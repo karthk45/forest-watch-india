@@ -1,0 +1,44 @@
+# Forest Watch India — Build Log & Stages
+
+This file tracks how **Forest Watch India** was built step by step, including what I learned, tested, and ran into at each stage.
+
+## Project Goal
+A free web app with a year slider (2016–2026) showing real Sentinel-2 satellite imagery of 8 major Indian forests (1,000+ km² each), highlighting cleared areas over time using an NDVI baseline and a PyTorch U-Net model.
+
+---
+
+## Stage 0: Foundations & Setup
+- **Status:** Completed
+- **What I did:**
+  - Learned core NDVI formula: `NDVI = (NIR - Red) / (NIR + Red)`.
+  - Practiced computing and plotting a 3x3 NDVI array in Jupyter Notebook using NumPy and Matplotlib (`RdYlGn` colormap).
+  - Initialized Google Earth Engine in Google Colab (`forest-watch-india`) via `firstimg.ipynb`.
+  - Ran a test elevation query at `(80.05, 16.23)` and confirmed the output (`76`).
+
+## Stage 1: Google Earth Engine & Sentinel-2 Imagery
+- **Status:** In Progress
+- **Goal:** Load and export cloud-free Jan–Apr median composites per year (2016–2026) for the 8 selected forests.
+- **Notes / What worked:**
+  - *(Add notes as you go)*
+
+## Stage 2: Baseline Forest Mask (NDVI)
+- **Status:** Upcoming
+- **Goal:** Build a threshold-based NDVI forest mask to use as a simple baseline for comparison.
+
+## Stage 3: U-Net Segmentation Model (PyTorch)
+- **Status:** Upcoming
+- **Goal:** Train a PyTorch U-Net in Google Colab using ESA WorldCover labels.
+
+## Stage 4: Validation & Benchmarking
+- **Status:** Upcoming
+- **Goal:** Validate against Hansen Global Forest Change and held-out forests; compare U-Net accuracy against the NDVI baseline.
+
+## Stage 5: Web App (Leaflet + GitHub Pages)
+- **Status:** Upcoming
+- **Goal:** Export images, build the Leaflet map with the 2016–2026 year slider and cleared-area toggle, and deploy for free on GitHub Pages.
+
+---
+
+## Quick Reminders for Future Me
+- **Stack:** Python, Google Earth Engine (non-commercial), Google Colab, PyTorch, Leaflet, GitHub Pages (100% free).
+- **Important:** Never commit API keys, service account JSONs, or personal credentials to this repo.
