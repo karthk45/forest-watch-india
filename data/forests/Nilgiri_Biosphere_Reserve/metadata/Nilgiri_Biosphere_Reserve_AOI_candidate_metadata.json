@@ -1,0 +1,72 @@
+{
+  "forest_id": "Nilgiri_Biosphere_Reserve",
+  "forest_name": "Nilgiri Biosphere Reserve — Core Zone, Feature 2, Part 6",
+  "selected_scope": "Nilgiri Biosphere Reserve — Core Zone, Feature 2, Part 6",
+  "source_boundary_filename": "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate.geojson",
+  "generated_aoi_filename": "Nilgiri_Biosphere_Reserve_AOI_candidate.geojson",
+  "generated_kml_filename": "Nilgiri_Biosphere_Reserve_AOI_candidate.kml",
+  "source_url": "https://bioportalstprod.blob.core.windows.net/portal-media-public/BR/INNi2000/simplified_shapefile.geojson",
+  "original_crs": "EPSG:4326 (source GeoJSON coordinate convention)",
+  "final_crs": "EPSG:4326",
+  "measurement_crs": "EPSG:32643",
+  "geometry_type": "Polygon",
+  "feature_count": 1,
+  "polygon_count": 1,
+  "disconnected_polygon_count": 1,
+  "approximate_area_km2": 517.090791,
+  "approximate_perimeter_km": 150.11713,
+  "bounding_box_west_south_east_north": [
+    76.2142826,
+    11.6080178,
+    76.5718915,
+    11.9174432
+  ],
+  "official_published_area_km2": null,
+  "geometry_valid": true,
+  "empty_geometry_count": 0,
+  "geographical_verification_status": "GEOMETRICALLY VALID, SOURCE REVIEW PENDING",
+  "aoi_approval_status": "CANDIDATE — NOT FINAL",
+  "verification_date_utc": "2026-12-29T08:38:31+00:00",
+  "candidate_file_action": "CREATED",
+  "source_limitation": "Simplified UNESCO geometry; measured 7-part core total differs from published 1,240 km².",
+  "source_reference_csv": "data\\forests\\Nilgiri_Biosphere_Reserve\\references\\Nilgiri_Biosphere_Reserve_boundary_sources.csv",
+  "map_preview": "outputs\\forests\\Nilgiri_Biosphere_Reserve\\quality_reports\\Nilgiri_Biosphere_Reserve_AOI_candidate_preview.html",
+  "geometry_repaired": false,
+  "nilgiri_source_feature_index_one_based": 2,
+  "nilgiri_source_polygon_part_index_one_based": 6,
+  "forest_code": "FH-07",
+  "parent_core_zone_published_area_km2": 1240.0,
+  "note": "No official area is published for this individual connected polygon. 1,240 km2 is the published parent Core Zone area.",
+  "supporting_sources": [
+    {
+      "organisation": "G.B. Pant National Institute of Himalayan Environment",
+      "dataset_name": "Compendium on Indian Biosphere Reserves — Nilgiri zonation and area",
+      "url": "https://gbpihed.gov.in/PDF/Publication/comp_IBR.pdf",
+      "verification_notes": "Reports 5,520 km2 total reserve area and 1,240 km2 core area; provides a zonation map, not a downloadable georeferenced boundary. The measured simplified source Core Zone (1,358.294 km2) differs."
+    },
+    {
+      "organisation": "UNESCO",
+      "dataset_name": "Nilgiri — Man and the Biosphere Programme site record",
+      "url": "https://www.unesco.org/en/mab/nilgiri",
+      "verification_notes": "Reports 552,000 ha total reserve area and describes core/buffer/transition ecological roles; does not validate the selected connected polygon."
+    },
+    {
+      "organisation": "UNESCO Man and the Biosphere Programme",
+      "dataset_name": "SC-25/CONF.237/12 — Periodic review recommendations, Nilgiri Biosphere Reserve",
+      "url": "https://articles.unesco.org/sites/default/files/medias/fichiers/2025/08/SC-25-CONF.237-12_EN_Periodic_Review.pdf",
+      "verification_notes": "The review requested a high-resolution zonation map and shapefiles from national authorities; supports treating the simplified candidate as unverified."
+    },
+    {
+      "organisation": "Wildlife Institute of India, Ministry of Environment, Forest and Climate Change",
+      "dataset_name": "List of Biosphere Reserves in India",
+      "url": "https://v1.wii.gov.in/wildlife_database_list_of_biosphere_reserves_in_india",
+      "verification_notes": "Lists Nilgiri with core area 1,240 km2 and buffer area 4,280 km2; not a spatial boundary source."
+    }
+  ],
+  "state_or_states": "Tamil Nadu, Kerala and Karnataka",
+  "districts": null,
+  "ecosystem": null,
+  "source_organisation": "UNESCO Biosphere and Geopark Resource Hub",
+  "source_dataset_name": "Nilgiri Biosphere Reserve simplified shapefile GeoJSON",
+  "source_original_filename": null
+}

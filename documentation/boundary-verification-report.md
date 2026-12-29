@@ -40,3 +40,31 @@ Per-forest source CSVs and metadata JSON files remain the detailed source of rec
 - Dudhwa remains explicitly scoped to Dudhwa National Park. Kanha remains National Park. Nallamala is the Amrabad Reserved Forest component. Nilgiri zones remain distinct.
 - The project-wide selectable-layer map was regenerated from the eight currently selected candidate boundaries; tooltips disclose the scope and data limitations.
 - No satellite imagery download, Google Earth Engine upload, NDVI production processing, U-Net training, change detection, annual forest-area calculation, website development, commit, or push was performed in this cleanup.
+
+
+## AOI candidate acquisition update
+
+Candidate artifacts are prepared for review; none is promoted to a final AOI. Geometry checks do not establish legal or geographical scope.
+
+| Forest | Candidate geometry | Area (km²) | Features | Parts | Status | GeoJSON candidate | KML candidate |
+|---|---|---:|---:|---:|---|---|---|
+| Great Himalayan National Park | MultiPolygon | 832.019 | 1 | 2 | GEOMETRICALLY VALID, AREA/SCOPE REVIEW PENDING | `data\forests\Great_Himalayan_National_Park\boundary\Great_Himalayan_National_Park_AOI_candidate.geojson` | `data\forests\Great_Himalayan_National_Park\boundary\Great_Himalayan_National_Park_AOI_candidate.kml` |
+| Dudhwa National Park | Polygon | 771.276 | 1 | 1 | GEOGRAPHICAL SCOPE UNRESOLVED | `data\forests\Dudhwa_Forest_Landscape\boundary\Dudhwa_Forest_Landscape_AOI_candidate.geojson` | `data\forests\Dudhwa_Forest_Landscape\boundary\Dudhwa_Forest_Landscape_AOI_candidate.kml` |
+| Sariska Tiger Reserve | Polygon | 1249.027 | 1 | 1 | GEOGRAPHICAL SCOPE UNRESOLVED | `data\forests\Sariska_Tiger_Reserve\boundary\Sariska_Tiger_Reserve_AOI_candidate.geojson` | `data\forests\Sariska_Tiger_Reserve\boundary\Sariska_Tiger_Reserve_AOI_candidate.kml` |
+| Kanha National Park | Polygon | 933.245 | 1 | 1 | GEOMETRICALLY VALID, SOURCE REVIEW PENDING | `data\forests\Kanha_National_Park\boundary\Kanha_National_Park_AOI_candidate.geojson` | `data\forests\Kanha_National_Park\boundary\Kanha_National_Park_AOI_candidate.kml` |
+| Nallamala Forest — Amrabad Reserved Forest component | Polygon | 1896.988 | 1 | 1 | GEOMETRICALLY VALID, COMPONENT SCOPE DOCUMENTED | `data\forests\Nallamala_Forest\boundary\Nallamala_Forest_AOI_candidate.geojson` | `data\forests\Nallamala_Forest\boundary\Nallamala_Forest_AOI_candidate.kml` |
+| Periyar Tiger Reserve | Polygon | 783.295 | 2 | 2 | GEOGRAPHICAL SCOPE UNRESOLVED | `data\forests\Periyar_Tiger_Reserve\boundary\Periyar_Tiger_Reserve_AOI_candidate.geojson` | `data\forests\Periyar_Tiger_Reserve\boundary\Periyar_Tiger_Reserve_AOI_candidate.kml` |
+| Nilgiri Biosphere Reserve — Core Zone, Feature 2, Part 6 | Polygon | 517.091 | 1 | 1 | GEOMETRICALLY VALID, SOURCE REVIEW PENDING | `data\forests\Nilgiri_Biosphere_Reserve\boundary\Nilgiri_Biosphere_Reserve_AOI_candidate.geojson` | `data\forests\Nilgiri_Biosphere_Reserve\boundary\Nilgiri_Biosphere_Reserve_AOI_candidate.kml` |
+| Bhitarkanika Wildlife Sanctuary | Polygon | 695.292 | 1 | 1 | GEOGRAPHICAL SCOPE UNRESOLVED | `data\forests\Bhitarkanika_Wildlife_Sanctuary\boundary\Bhitarkanika_Wildlife_Sanctuary_AOI_candidate.geojson` | `data\forests\Bhitarkanika_Wildlife_Sanctuary\boundary\Bhitarkanika_Wildlife_Sanctuary_AOI_candidate.kml` |
+
+Nilgiri contains only Core Zone feature 2, part 6 (one-based), 517.091 km². Its source is a simplified UNESCO GeoJSON and the component is not approved as an authoritative boundary. Periyar, Dudhwa, Sariska and Bhitarkanika remain geographically unresolved. Original source datasets and pre-existing AOI files were preserved. Each forest preview is in its existing `quality_reports/` folder.
+
+
+## Bhitarkanika 2020 notification-coordinate candidate
+
+The Government of Odisha schedule contains 1,001 numbered survey stations. The extracted CSV preserves each published Easting/Northing and DMS pair. Joining the DMS coordinates in station order produced a valid Polygon candidate measuring **721.059 km²** (EPSG:32645), compared with the notification’s **673 km²**. Five coordinate pairs differ by more than 5 m between the printed DMS and Easting/Northing; the largest difference is about **810 m**. The derived candidate has a **162.456 km² symmetric difference** from the existing NCSCM candidate. The notification says effectiveness begins on Gazette publication, and that date was not independently confirmed. Therefore both Bhitarkanika candidates remain unapproved.
+
+- Survey schedule: `data/forests/Bhitarkanika_Wildlife_Sanctuary/references/Bhitarkanika_2020_notification_survey_stations.csv`
+- Derived GeoJSON: `data/forests/Bhitarkanika_Wildlife_Sanctuary/boundary/Bhitarkanika_Wildlife_Sanctuary_2020_notification_coordinate_reconstruction_candidate.geojson`
+- Derived KML: `data/forests/Bhitarkanika_Wildlife_Sanctuary/boundary/Bhitarkanika_Wildlife_Sanctuary_2020_notification_coordinate_reconstruction_candidate.kml`
+- Comparison preview: `outputs/forests/Bhitarkanika_Wildlife_Sanctuary/quality_reports/Bhitarkanika_2020_notification_coordinate_reconstruction_comparison.html`

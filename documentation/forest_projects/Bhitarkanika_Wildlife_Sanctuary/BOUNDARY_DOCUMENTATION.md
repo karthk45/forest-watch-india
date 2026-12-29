@@ -19,3 +19,21 @@ Geometry Polygon; one feature; 1 polygon component; candidate area 695.292 km²;
 ## Limitations
 
 Official published area is 673 km². The NCSCM polygon measures 695.292 km², a 3.31% difference. It is a candidate pending comparison with the 2020 notification. The sanctuary includes wetland and estuarine areas in addition to mangrove forest.
+
+
+## AOI candidate acquisition update
+
+- **Candidate scope:** Bhitarkanika Wildlife Sanctuary
+- **Candidate GeoJSON:** `data/forests/Bhitarkanika_Wildlife_Sanctuary/boundary/Bhitarkanika_Wildlife_Sanctuary_AOI_candidate.geojson`
+- **Candidate KML:** `data/forests/Bhitarkanika_Wildlife_Sanctuary/boundary/Bhitarkanika_Wildlife_Sanctuary_AOI_candidate.kml`
+- **Preview:** `outputs/forests/Bhitarkanika_Wildlife_Sanctuary/quality_reports/Bhitarkanika_Wildlife_Sanctuary_AOI_candidate_preview.html`
+- **Approval status:** Candidate only; not approved as a geographically verified final AOI.
+- **Geometry:** Candidate source geometry is preserved without repair or dissolve. See the matching `metadata/Bhitarkanika_Wildlife_Sanctuary_AOI_candidate_metadata.json` and project-wide `documentation/boundary-verification-report.md` for measurements and limitations.
+
+
+
+## 2020 notification coordinate reconstruction review
+
+The official schedule of 1,001 survey stations was extracted to `data/forests/Bhitarkanika_Wildlife_Sanctuary/references/Bhitarkanika_2020_notification_survey_stations.csv`. Connecting the printed DMS coordinates in station order creates a valid Polygon candidate measuring 721.059 km² in EPSG:32645, 7.141% above the notification’s 673 km². Five Easting/Northing and DMS pairs differ by more than 5 m; the maximum difference is about 810 m. The schedule does not explicitly state the UTM datum, and the notification’s effective date depends on Gazette publication, not independently confirmed here.
+
+The reconstructed candidate and its KML/preview are preserved separately from the NCSCM candidate. Neither is approved as final while these discrepancies remain.

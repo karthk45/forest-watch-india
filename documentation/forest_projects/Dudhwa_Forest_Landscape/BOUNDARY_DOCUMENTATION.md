@@ -20,3 +20,14 @@
 - **Next use:** Suitable for the student project at the stated scope; source/legal review may still be needed before production interpretation.
 
 Measurements are approximate project QA values, not official notified areas. Source datasets were not modified.
+
+
+## AOI candidate acquisition update
+
+- **Candidate scope:** Dudhwa National Park
+- **Candidate GeoJSON:** `data/forests/Dudhwa_Forest_Landscape/boundary/Dudhwa_Forest_Landscape_AOI_candidate.geojson`
+- **Candidate KML:** `data/forests/Dudhwa_Forest_Landscape/boundary/Dudhwa_Forest_Landscape_AOI_candidate.kml`
+- **Preview:** `outputs/forests/Dudhwa_Forest_Landscape/quality_reports/Dudhwa_Forest_Landscape_AOI_candidate_preview.html`
+- **Approval status:** Candidate only; not approved as a geographically verified final AOI.
+- **Geometry:** Candidate source geometry is preserved without repair or dissolve. See the matching `metadata/Dudhwa_Forest_Landscape_AOI_candidate_metadata.json` and project-wide `documentation/boundary-verification-report.md` for measurements and limitations.
+

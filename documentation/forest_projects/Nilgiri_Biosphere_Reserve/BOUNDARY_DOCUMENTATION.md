@@ -18,3 +18,14 @@
 - **Next use:** Suitable for the student project at the stated scope; source/legal review may still be needed before production interpretation.
 
 Measurements are approximate project QA values, not official notified areas. Source datasets were not modified.
+
+
+## AOI candidate acquisition update
+
+- **Candidate scope:** Nilgiri Biosphere Reserve — Core Zone, Feature 2, Part 6
+- **Candidate GeoJSON:** `data/forests/Nilgiri_Biosphere_Reserve/boundary/Nilgiri_Biosphere_Reserve_AOI_candidate.geojson`
+- **Candidate KML:** `data/forests/Nilgiri_Biosphere_Reserve/boundary/Nilgiri_Biosphere_Reserve_AOI_candidate.kml`
+- **Preview:** `outputs/forests/Nilgiri_Biosphere_Reserve/quality_reports/Nilgiri_Biosphere_Reserve_AOI_candidate_preview.html`
+- **Approval status:** Candidate only; not approved as a geographically verified final AOI.
+- **Geometry:** Candidate source geometry is preserved without repair or dissolve. See the matching `metadata/Nilgiri_Biosphere_Reserve_AOI_candidate_metadata.json` and project-wide `documentation/boundary-verification-report.md` for measurements and limitations.
+

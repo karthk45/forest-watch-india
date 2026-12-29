@@ -1,0 +1,55 @@
+{
+  "forest_id": "Bhitarkanika_Wildlife_Sanctuary",
+  "forest_code": "FH-08",
+  "official_name": "Bhitarkanika Wildlife Sanctuary",
+  "selected_scope": "Wildlife Sanctuary after 2020 boundary rationalisation",
+  "source_organisation": "Government of Odisha, Forest & Environment Department",
+  "source_document": "Notification No. FE-WL-WLF-0054-2015-2289, dated 18 February 2020; Schedule of GPS pillar coordinates and boundary description",
+  "source_url": "https://odishaforest.in/admin/data/documents/div_working_plan_file_1156594970.pdf",
+  "coordinate_source_file": "Bhitarkanika_2020_notification_survey_stations.csv",
+  "derived_geojson": "Bhitarkanika_Wildlife_Sanctuary_2020_notification_coordinate_reconstruction_candidate.geojson",
+  "derived_kml": "Bhitarkanika_Wildlife_Sanctuary_2020_notification_coordinate_reconstruction_candidate.kml",
+  "source_coordinate_reference": "Datum/projection for the listed coordinate columns is not stated explicitly; DMS coordinates used for the GeoJSON candidate. Easting/Northing are consistent with UTM zone 45N for most rows, but not all.",
+  "final_crs": "EPSG:4326 (DMS values interpreted as longitude/latitude; datum assumption documented)",
+  "measurement_crs": "EPSG:32645",
+  "geometry_type": "Polygon",
+  "feature_count": 1,
+  "polygon_count": 1,
+  "disconnected_polygon_count": 1,
+  "survey_station_count": 1001,
+  "area_km2": 721.058707,
+  "perimeter_km": 260.954625,
+  "published_notified_area_km2": 673.0,
+  "area_difference_km2": 48.058707,
+  "area_difference_percent": 7.141,
+  "bounding_box_west_south_east_north": [
+    86.6662972,
+    20.3120111,
+    87.0583083,
+    20.7913194
+  ],
+  "geometry_valid": true,
+  "empty_geometry": false,
+  "utm_vs_dms_rows_over_5m": 5,
+  "largest_utm_vs_dms_discrepancy": {
+    "pillar_no": 274,
+    "distance_m": 810.344
+  },
+  "comparison_with_existing_nscm_candidate": {
+    "existing_candidate_area_km2": 695.291813,
+    "intersection_area_km2": 626.947011,
+    "symmetric_difference_area_km2": 162.456492
+  },
+  "verification_status": "GEOMETRICALLY VALID, OFFICIAL COORDINATE SCHEDULE DERIVED, SOURCE/DATUM/AREA DISCREPANCIES PENDING",
+  "aoi_approval_status": "CANDIDATE — NOT FINAL",
+  "legal_effectiveness_note": "The notification says it takes effect upon publication in the Odisha Gazette; this review has not independently confirmed the Gazette publication date.",
+  "known_limitations": [
+    "The reconstructed area is about 721.059 km², 48.059 km² (7.14%) above the 673 km² stated in Schedule A.",
+    "Five coordinate rows have more than 5 m difference between the listed UTM and DMS pairs; maximum is about 810 m at pillar 274.",
+    "The schedule does not state a datum or CRS for the UTM columns.",
+    "This candidate is derived from a coordinate schedule; it is not a direct official vector download.",
+    "Original NCSCM candidate and original source files are preserved."
+  ],
+  "map_preview": "outputs\\forests\\Bhitarkanika_Wildlife_Sanctuary\\quality_reports\\Bhitarkanika_2020_notification_coordinate_reconstruction_comparison.html",
+  "access_date_utc": "2026-12-29"
+}
