@@ -1,0 +1,59 @@
+{
+  "forest_name": "Nallamala Forest",
+  "forest_folder": "Nallamala_Forest",
+  "states_or_regions": "Andhra Pradesh and Telangana",
+  "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
+  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "boundary_type": "Candidate only: Reserved forest block; Amrabad; candidate only",
+  "geometry_type": "Polygon",
+  "boundary_files": [
+    "Nallamala_Forest_Amrabad_Reserved_Forest_candidate.geojson",
+    "Nallamala_Forest_Amrabad_Reserved_Forest_candidate.kml",
+    "Nallamala_Forest_Amrabad_Reserved_Forest_candidate_coordinates.csv",
+    "Nallamala_Forest_Amrabad_Reserved_Forest_candidate_source_response.json"
+  ],
+  "area_km2": 1902.555,
+  "perimeter_km": 466.545,
+  "crs": "EPSG:4326 (longitude, latitude)",
+  "bounding_box": [
+    78.48981279915911,
+    16.009583007000455,
+    79.23198636105494,
+    16.53166232873448
+  ],
+  "polygon_count": 1,
+  "source_dataset_name": "Forest Boundary service: Amrabad Reserved Forest feature",
+  "publishing_organisation": "Telangana Remote Sensing Applications Centre (TGRAC), Government of Telangana",
+  "dataset_date": "Layer date not stated",
+  "geometry_validation_result": "Basic coordinate/ring checks passed; 6586 coordinate positions. Full topological validity not evaluated.",
+  "source_verification_status": "Government TGRAC feature layer verified; feature scope is Amrabad Reserved Forest only",
+  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "known_limitations": [
+    "No boundary was fabricated.",
+    "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
+    "A government source does not automatically establish a match to the project study area.",
+    "Candidate geometry is not the complete project study area.",
+    "Area and perimeter are approximate spherical geodesic calculations from EPSG:4326 coordinates; not official gazetted values.",
+    "Full topological validity has not been checked with a GIS geometry library."
+  ],
+  "sources": [
+    {
+      "dataset_name": "Forest Boundary service: Amrabad Reserved Forest feature",
+      "organisation": "Telangana Remote Sensing Applications Centre (TGRAC), Government of Telangana",
+      "original_url": "https://tgrac.telangana.gov.in/arcgis/rest/services/AdministrativeInfoSystem_Folder/Administrative_Information_System/MapServer/31",
+      "dataset_type": "ArcGIS polygon Feature Service",
+      "boundary_category": "Reserved forest block; Amrabad; candidate only",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Feature attribute names Amrabad Reserved Forest. This is a component within the broader Nallamala region, not a complete Nallamala boundary."
+    },
+    {
+      "dataset_name": "Nagarjunasagar-Srisailam Tiger Reserve MEE profile",
+      "organisation": "Wildlife Institute of India / MoEFCC",
+      "original_url": "https://mee-tr.wii.gov.in/Home/Geospatial/nagarjunasagar-srisailam-tiger-reserve",
+      "dataset_type": "Government research portal",
+      "boundary_category": "Tiger Reserve context",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Protected-area context only; not assumed identical to the wider Nallamala landscape."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "forest_name": "Nilgiri Biosphere Reserve",
+  "forest_folder": "Nilgiri_Biosphere_Reserve",
+  "states_or_regions": "Tamil Nadu, Kerala and Karnataka",
+  "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
+  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "boundary_type": "Candidate: UNESCO-designated Nilgiri Biosphere Reserve boundary",
+  "geometry_type": "Polygon features in a FeatureCollection (Buffer, Core and Transition zones)",
+  "boundary_files": [
+    "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate_source_response.geojson",
+    "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate.geojson",
+    "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate.kml",
+    "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate_coordinates.csv"
+  ],
+  "area_km2": 6351.491,
+  "perimeter_km": 2514.63,
+  "crs": "EPSG:4326 (longitude, latitude)",
+  "bounding_box": [
+    76.0051983638003,
+    10.819808237859935,
+    77.2359684636603,
+    12.259747817375343
+  ],
+  "polygon_count": 20,
+  "source_dataset_name": "Nilgiri Biosphere Reserve simplified shapefile GeoJSON",
+  "publishing_organisation": "UNESCO Biosphere and Geopark Resource Hub",
+  "dataset_date": "Not stated",
+  "geometry_validation_result": "Basic ring and coordinate checks passed for all three zonation features; full topology not evaluated.",
+  "source_verification_status": "UNESCO site API identifies Nilgiri as a biosphere reserve and provides simplified GeoJSON for its three zonation features; explicit reuse terms not confirmed.",
+  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "known_limitations": [
+    "No boundary was fabricated.",
+    "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
+    "A government source does not automatically establish a match to the project study area.",
+    "This represents the UNESCO biosphere reserve, not necessarily every forest management or study boundary.",
+    "UNESCO resource is explicitly simplified; positional precision may be reduced.",
+    "Area and perimeter are spherical geodesic estimates from EPSG:4326 coordinates.",
+    "UNESCO API attributes total_area=552000 ha (5,520 km2); calculated area from the simplified zone polygons is 6351.491 km2, so the source geometry has a material coverage/area discrepancy and must not be approved until reconciled.",
+    "Areas are summed across zone features; topology/overlap was not evaluated."
+  ],
+  "sources": [
+    {
+      "dataset_name": "Biosphere Reserve overview",
+      "organisation": "Tamil Nadu Forest Department, Government of Tamil Nadu",
+      "original_url": "https://forests.tn.gov.in/pages/view/BiosphereReserve",
+      "dataset_type": "Official information page",
+      "boundary_category": "Biosphere reserve and Tamil Nadu component areas",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Describes reserve and state components; no downloadable complete polygon retrieved."
+    },
+    {
+      "dataset_name": "Nilgiri Biosphere Reserve northern-part map resource",
+      "organisation": "National Atlas & Thematic Mapping Organisation, Department of Science & Technology, Government of India",
+      "original_url": "https://geoportal.natmo.gov.in/dataset/nilgiri-biosphere-reserve-northernpart/resource/85753afe-b17a-4874-91a7-92fce3995f9b",
+      "dataset_type": "Map catalogue resource",
+      "boundary_category": "Northern portion reference map",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Northern-part map is not a complete georeferenced reserve polygon."
+    }
+  ],
+  "zone_area_estimates_km2": {
+    "Buffer": 3726.129,
+    "Core": 1363.911,
+    "Transition": 1261.451
+  }
+}

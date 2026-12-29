@@ -1,0 +1,31 @@
+{
+  "forest": {
+    "name": "Nallamala",
+    "states": [
+      "Andhra Pradesh",
+      "Telangana"
+    ],
+    "status": "pilot"
+  },
+  "searched_at_utc": "2026-12-24T10:59:45.732610+00:00",
+  "catalogue": "ArcGIS Online public item catalogue",
+  "candidate_count": 1,
+  "candidates": [
+    {
+      "item_id": "f9e7406c34fb4b67b876871636f17d08",
+      "title": "Nallamalai Forests",
+      "type": "Web Map",
+      "owner": "michael.coffey34",
+      "url": "",
+      "item_page": "https://www.arcgis.com/home/item.html?id=f9e7406c34fb4b67b876871636f17d08",
+      "snippet": null,
+      "description": null,
+      "modified_epoch": 1559543859000,
+      "access": "public",
+      "search_query": "\"Nallamala\" AND (forest OR reserve OR park)",
+      "review_status": "NOT_REVIEWED"
+    }
+  ],
+  "errors": [],
+  "important_note": "These are unverified leads. A matching title does not prove that a dataset contains the correct forest boundary. Check source authority, geographic coverage, date, geometry and licensing before use."
+}

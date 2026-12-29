@@ -1,0 +1,86 @@
+{
+  "forest": {
+    "name": "Great Himalayan National Park",
+    "states": [
+      "Himachal Pradesh"
+    ],
+    "status": "provisional"
+  },
+  "searched_at_utc": "2026-12-24T10:59:47.846864+00:00",
+  "catalogue": "ArcGIS Online public item catalogue",
+  "candidate_count": 5,
+  "candidates": [
+    {
+      "item_id": "f5503447f0fd43b9b09726b0f300117a",
+      "title": "Great Himalayan National Park PA Polygon",
+      "type": "Web Map",
+      "owner": "muntsere_IU",
+      "url": "",
+      "item_page": "https://www.arcgis.com/home/item.html?id=f5503447f0fd43b9b09726b0f300117a",
+      "snippet": null,
+      "description": null,
+      "modified_epoch": 1760955911000,
+      "access": "public",
+      "search_query": "\"Great Himalayan National Park\" AND (forest OR reserve OR park)",
+      "review_status": "NOT_REVIEWED"
+    },
+    {
+      "item_id": "328145050edf4fbba5dff5f02c7fae8e",
+      "title": "Great Himalayan National Park, Himachal Pradesh",
+      "type": "Web Map",
+      "owner": "csander5_Samford",
+      "url": "",
+      "item_page": "https://www.arcgis.com/home/item.html?id=328145050edf4fbba5dff5f02c7fae8e",
+      "snippet": null,
+      "description": null,
+      "modified_epoch": 1479755652000,
+      "access": "public",
+      "search_query": "\"Great Himalayan National Park\" AND \"Himachal Pradesh\"",
+      "review_status": "NOT_REVIEWED"
+    },
+    {
+      "item_id": "38ee33b9237b429dbc0372b76bac834b",
+      "title": "Punjab, India",
+      "type": "StoryMap",
+      "owner": "Karam_Hartmann",
+      "url": "https://storymaps.arcgis.com/stories/38ee33b9237b429dbc0372b76bac834b",
+      "item_page": "https://www.arcgis.com/home/item.html?id=38ee33b9237b429dbc0372b76bac834b",
+      "snippet": "Your next posting on the Indian subcontinent.",
+      "description": "<p>India’s government takes the form of a federal union consisting of 28 states and 8 union territories, one of which being Punjab. India is bounded to the south by the Indian Ocean, to the southwest by the Arabian Sea and to the southeast by the Bay of Bengal. India shares land borders with Pakistan to its west, Nepal, China, and Bhutan to its north, and Bangladesh and Myanmar to its east. The capital city of India is New Delhi. </p><p></p><p>India possesses a diverse natural environment, with key features being the Deccan Traps, the Gangetic Plains and the Himalayas. India possesses many natural world heritage sites, such as Keoladeo National Park and the Great Himalayan National Park Conservation Area.  </p>",
+      "modified_epoch": 1665529864000,
+      "access": "public",
+      "search_query": "\"Great Himalayan National Park\" AND (forest OR reserve OR park)",
+      "review_status": "NOT_REVIEWED"
+    },
+    {
+      "item_id": "90248d5c0faa466b9732c2388bb0115e",
+      "title": "The Great Himalayan National Park",
+      "type": "Web Map",
+      "owner": "managedhomz",
+      "url": "",
+      "item_page": "https://www.arcgis.com/home/item.html?id=90248d5c0faa466b9732c2388bb0115e",
+      "snippet": "India",
+      "description": null,
+      "modified_epoch": 1461486376000,
+      "access": "public",
+      "search_query": "\"Great Himalayan National Park\" AND (forest OR reserve OR park)",
+      "review_status": "NOT_REVIEWED"
+    },
+    {
+      "item_id": "03306df1eb884394956786b472fcce85",
+      "title": "The Great Himalayan National Park  ",
+      "type": "StoryMap",
+      "owner": "tstormt",
+      "url": "https://storymaps.arcgis.com/stories/03306df1eb884394956786b472fcce85",
+      "item_page": "https://www.arcgis.com/home/item.html?id=03306df1eb884394956786b472fcce85",
+      "snippet": "Save the Snow Leopards ",
+      "description": null,
+      "modified_epoch": 1575295298000,
+      "access": "public",
+      "search_query": "\"Great Himalayan National Park\" AND (forest OR reserve OR park)",
+      "review_status": "NOT_REVIEWED"
+    }
+  ],
+  "errors": [],
+  "important_note": "These are unverified leads. A matching title does not prove that a dataset contains the correct forest boundary. Check source authority, geographic coverage, date, geometry and licensing before use."
+}

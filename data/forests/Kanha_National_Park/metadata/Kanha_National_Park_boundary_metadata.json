@@ -1,0 +1,42 @@
+{
+  "forest_name": "Kanha National Park",
+  "forest_folder": "Kanha_National_Park",
+  "states_or_regions": "Madhya Pradesh",
+  "collection_timestamp_utc": "2026-12-28T06:34:52+00:00",
+  "study_scope_status": "Candidate protected-area boundary; confirm National Park versus Tiger Reserve scope before final approval.",
+  "boundary_type": "National Park (protected area) candidate",
+  "geometry_type": "Polygon",
+  "boundary_files": [
+    "NTCA_PA_TR_Corridor_Final_source.zip",
+    "Kanha_National_Park_NTCA_National_Park_candidate.geojson",
+    "Kanha_National_Park_NTCA_National_Park_candidate.kml",
+    "Kanha_National_Park_NTCA_National_Park_candidate_coordinates.csv"
+  ],
+  "area_km2": 936.367,
+  "perimeter_km": 265.458,
+  "crs": "EPSG:4326 (longitude, latitude)",
+  "bounding_box": [
+    80.50250244140622,
+    22.04760932922389,
+    81.04667663574216,
+    22.41766929626479
+  ],
+  "polygon_count": 1,
+  "source_dataset_name": "PA_TR_Corridor_Final.kml — Kanha feature",
+  "publishing_organisation": "National Tiger Conservation Authority, Government of India",
+  "dataset_date": "NTCA archive URL path contains 2022; exact dataset date not verified",
+  "geometry_validation_result": "Basic ring closure, coordinate-range and non-empty checks passed for 2288 coordinate positions. Full topology not evaluated.",
+  "source_verification_status": "NTCA government archive and Kanha feature verified; independent Madhya Pradesh government area references reviewed. NTCA explicitly disclaims warranty of accuracy/completeness/currency.",
+  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "source_reported_area_km2": 941.793,
+  "cross_reference_area_km2": 940.0,
+  "area_estimate_difference_vs_ntca_km2": -5.426,
+  "area_estimate_difference_vs_mpforest_km2": -3.633,
+  "known_limitations": [
+    "The polygon is a protected National Park boundary; it is not the full Kanha Tiger Reserve boundary, which also includes buffer/peripheral areas and Phen Wildlife Sanctuary.",
+    "The source geometry is from an NTCA KML; NTCA warns that it does not guarantee accuracy, completeness, currency, or suitability.",
+    "Area and perimeter are spherical geodesic estimates from the source EPSG:4326 coordinates, not official area measurements.",
+    "The calculated area is approximately 936.37 km2, compared with NTCA REP_AREA 941.793 km2 and Madhya Pradesh government references of approximately 940 km2; discrepancy is small but still requires GIS topology and official map review.",
+    "Explicit reuse licence for the KML is not stated in the source catalogue."
+  ]
+}

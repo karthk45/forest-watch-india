@@ -1,0 +1,59 @@
+{
+  "forest_name": "Silent Valley National Park",
+  "forest_folder": "Silent_Valley_National_Park",
+  "states_or_regions": "Kerala",
+  "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
+  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "boundary_type": "Candidate: National Park; Silent Valley",
+  "geometry_type": "Polygon",
+  "boundary_files": [
+    "NTCA_PA_TR_Corridor_Final_source.zip",
+    "Silent_Valley_National_Park_NTCA_protected_area_candidate.kml",
+    "Silent_Valley_National_Park_NTCA_protected_area_candidate.geojson",
+    "Silent_Valley_National_Park_NTCA_protected_area_candidate_coordinates.csv"
+  ],
+  "area_km2": 88.73,
+  "perimeter_km": 53.294,
+  "crs": "EPSG:4326 (longitude, latitude)",
+  "bounding_box": [
+    76.38928241055419,
+    11.0785736014634,
+    76.48850542951664,
+    11.21750662801759
+  ],
+  "polygon_count": 1,
+  "source_dataset_name": "PA_TR_Corridor_Final.kml; feature Silent Valley",
+  "publishing_organisation": "National Tiger Conservation Authority, Government of India (NTCA)",
+  "dataset_date": "Archive URL path indicates 2022; dataset publication date not verified",
+  "geometry_validation_result": "Basic ring and coordinate checks passed; 206 coordinate positions; full topology not evaluated.",
+  "source_verification_status": "NTCA government source; feature identity/attributes matched; explicit licence/reuse terms not confirmed",
+  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "known_limitations": [
+    "No boundary was fabricated.",
+    "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
+    "A government source does not automatically establish a match to the project study area.",
+    "This is the matched protected-area feature and is not necessarily the complete project forest landscape.",
+    "Area and perimeter are spherical geodesic estimates from source KML coordinates; not official gazetted area.",
+    "Full topological validity was not evaluated."
+  ],
+  "sources": [
+    {
+      "dataset_name": "Silent Valley National Park notification",
+      "organisation": "Kerala Forest Department, Government of Kerala",
+      "original_url": "https://forest.kerala.gov.in/images/notifications/svnp/svnp_sanc.pdf",
+      "dataset_type": "Government notification",
+      "boundary_category": "National Park / reserve forest legal boundary description",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Legal text describes boundary and area; no vector geometry extracted."
+    },
+    {
+      "dataset_name": "Management Effectiveness Evaluation report",
+      "organisation": "Wildlife Institute of India / MoEFCC",
+      "original_url": "https://v1.wii.gov.in/images/images/documents/mee/Mee_Team-7.pdf",
+      "dataset_type": "Government research PDF",
+      "boundary_category": "National Park map/context",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Raster map and area context only; not vector geometry."
+    }
+  ]
+}

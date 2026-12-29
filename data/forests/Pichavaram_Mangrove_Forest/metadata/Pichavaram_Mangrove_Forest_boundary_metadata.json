@@ -1,0 +1,77 @@
+{
+  "forest_name": "Pichavaram Mangrove Forest",
+  "forest_folder": "Pichavaram_Mangrove_Forest",
+  "states_or_regions": "Tamil Nadu",
+  "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
+  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "boundary_type": "Candidate: Tamil Nadu State Wetlands Authority Ramsar site polygon",
+  "geometry_type": "MultiPolygon",
+  "boundary_files": [
+    "Pichavaram_Mangrove_Forest_Ramsar_site_candidate.geojson",
+    "Pichavaram_Mangrove_Forest_Ramsar_site_candidate.kml",
+    "Pichavaram_Mangrove_Forest_Ramsar_site_candidate_coordinates.csv",
+    "Pichavaram_Mangrove_Forest_Ramsar_site_candidate_source_response.geojson",
+    "Pichavaram_Mangrove_Forest_TNSWA_Ramsar_candidate_source_response.js",
+    "Pichavaram_Mangrove_Forest_TNSWA_Ramsar_candidate.geojson",
+    "Pichavaram_Mangrove_Forest_TNSWA_Ramsar_candidate.kml",
+    "Pichavaram_Mangrove_Forest_TNSWA_Ramsar_candidate_coordinates.csv"
+  ],
+  "area_km2": 14.845,
+  "perimeter_km": 24.293,
+  "crs": "EPSG:4326 (longitude, latitude; qgis2web GeoJSON CRS84)",
+  "bounding_box": [
+    79.7666987280001,
+    11.407245889,
+    79.8091184200001,
+    11.466763697
+  ],
+  "polygon_count": 1,
+  "source_dataset_name": "RamsarBoundary_2.js feature Pichavaram Mangrove",
+  "publishing_organisation": "Tamil Nadu State Wetlands Authority, Government of Tamil Nadu",
+  "dataset_date": "2022 designation",
+  "geometry_validation_result": "Basic ring/coordinate checks passed; 300 coordinate rows; full topology not evaluated.",
+  "source_verification_status": "Official TN State Wetlands Authority web map feature retrieved; reuse terms not confirmed",
+  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "known_limitations": [
+    "No boundary was fabricated.",
+    "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
+    "A government source does not automatically establish a match to the project study area.",
+    "Candidate geometry is not the complete project study area.",
+    "Area and perimeter are approximate spherical geodesic calculations from EPSG:4326 coordinates; not official gazetted values.",
+    "Full topological validity has not been checked with a GIS geometry library.",
+    "This is the official Ramsar wetland site boundary, not confirmed identical to mangrove forest cover or the final study AOI.",
+    "Area/perimeter are spherical geodesic estimates from source coordinates."
+  ],
+  "sources": [
+    {
+      "dataset_name": "Pichavaram Ramsar Information Sheet",
+      "organisation": "Tamil Nadu State Wetlands Authority / Government of Tamil Nadu",
+      "original_url": "https://tnswa.tn.gov.in/pdf/ris_document/Pichavaram%20Mangrove.pdf",
+      "dataset_type": "Government wetland information sheet",
+      "boundary_category": "Ramsar wetland site; not assumed identical to forest cover",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Official source describes Ramsar site and boundary; supports candidate identity, not forest-cover equivalence."
+    },
+    {
+      "dataset_name": "Ramsar sites polygon layer, feature 2482",
+      "organisation": "UNESCO Sites Navigator hosted ArcGIS service; layer publisher/licence needs confirmation",
+      "original_url": "https://services6.arcgis.com/eMd5K6XXEvJETxfQ/arcgis/rest/services/Ramsar_sites_(polygons)/FeatureServer/0",
+      "dataset_type": "ArcGIS polygon Feature Service",
+      "boundary_category": "Ramsar designated wetland site",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Exact feature Name=Pichavaram Mangrove, Ramsar_ID=2482. Saved as a candidate Ramsar site boundary only; not approved as forest cover boundary."
+    }
+  ],
+  "additional_candidates": [
+    {
+      "boundary_type": "UNESCO/Ramsar hosted polygon",
+      "files": [
+        "Pichavaram_Mangrove_Forest_Ramsar_site_candidate.geojson",
+        "Pichavaram_Mangrove_Forest_Ramsar_site_candidate.kml",
+        "Pichavaram_Mangrove_Forest_Ramsar_site_candidate_coordinates.csv",
+        "Pichavaram_Mangrove_Forest_Ramsar_site_candidate_source_response.geojson"
+      ],
+      "approval_status": "Not approved; publisher/licence confirmation needed."
+    }
+  ]
+}

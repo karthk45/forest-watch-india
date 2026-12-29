@@ -1,0 +1,24 @@
+{
+  "forest": {
+    "name": "Kanha National Park",
+    "states": [
+      "Madhya Pradesh"
+    ],
+    "status": "provisional"
+  },
+  "searched_at_utc": "2026-12-28T06:37:27+00:00",
+  "catalogue": "NTCA KML archive and official Madhya Pradesh sources",
+  "candidate_count": 1,
+  "candidates": [
+    {
+      "name": "Kanha National Park",
+      "source": "NTCA PA/TR/Corridor KML",
+      "feature_id": "419",
+      "reported_area_km2": 941.793,
+      "calculated_area_km2": 936.367,
+      "status": "candidate; not approved"
+    }
+  ],
+  "errors": [],
+  "important_note": "The National Park candidate is not the full Kanha Tiger Reserve boundary. Validate geometry and legal scope before analysis."
+}

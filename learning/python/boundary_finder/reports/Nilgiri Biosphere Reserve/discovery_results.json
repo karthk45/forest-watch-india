@@ -1,0 +1,60 @@
+{
+  "forest": {
+    "name": "Nilgiri Biosphere Reserve",
+    "states": [
+      "Tamil Nadu",
+      "Kerala",
+      "Karnataka"
+    ],
+    "status": "provisional"
+  },
+  "searched_at_utc": "2026-12-24T11:00:02.427199+00:00",
+  "catalogue": "ArcGIS Online public item catalogue",
+  "candidate_count": 3,
+  "candidates": [
+    {
+      "item_id": "147af56859b94dd9b37cc25c280a7b97",
+      "title": "BANDIPUR NATIONAL PARK",
+      "type": "StoryMap",
+      "owner": "suzaan.khan",
+      "url": "https://storymaps.arcgis.com/stories/147af56859b94dd9b37cc25c280a7b97",
+      "item_page": "https://www.arcgis.com/home/item.html?id=147af56859b94dd9b37cc25c280a7b97",
+      "snippet": "A protected forest ecosystem in Karnataka known for its rich biodiversity, thriving tiger population,and vital role in wildlife conservation",
+      "description": "<p></p><p>Bandipur National Park second highest Tiger population in India. Bandipur National Park is located in Gundulpet taluk, Chamarajanagar district. Park is the part of Nilgiri Biosphere Reserve making it largest protected area in Southern India and largest habitant of Wild Elephants in South Asia.</p><p>Bandipur National Park shares its boundary with 3 other National park namely Nagarahole National Park, Wayanad National Park and Mudumalai National park. </p>",
+      "modified_epoch": 1772384855000,
+      "access": "public",
+      "search_query": "\"Nilgiri Biosphere Reserve\" AND \"Karnataka\"",
+      "review_status": "NOT_REVIEWED"
+    },
+    {
+      "item_id": "fff9c9157dae49378b6a029c0d4f94d1",
+      "title": "Bandipur National Park",
+      "type": "StoryMap",
+      "owner": "jsaunders7_harfordcc",
+      "url": "https://storymaps.arcgis.com/stories/fff9c9157dae49378b6a029c0d4f94d1",
+      "item_page": "https://www.arcgis.com/home/item.html?id=fff9c9157dae49378b6a029c0d4f94d1",
+      "snippet": "GEO  101 Final Project",
+      "description": "<p></p><p>Bandipur National Park is located exactly 11°40&apos;-11°55&apos; N and 76°7&apos;-<br />76°52&apos;. E covering around 689.5 sq km (Journal, Bombay Nat. Hist., 1975). More generally it is located in the southern most region of the state of Karnataka in India, 80km from the city of Mysore. Formerly the Maharaja of Mysore&apos;s private hunting ground until 1941, giving it a unique history. The tigers and elephants once hunted for sport now serve as the purpose for the lands preservation. It is part of a greater Nilgiri Biosphere Reserve and moreover exemplifies India&apos;s push for ecological stability. Where the Deccan Plateau meets the Western Ghats the region is geographically diverse and biologically robust.</p>",
+      "modified_epoch": 1765453058000,
+      "access": "public",
+      "search_query": "\"Nilgiri Biosphere Reserve\" AND \"Karnataka\"",
+      "review_status": "NOT_REVIEWED"
+    },
+    {
+      "item_id": "4a35083db4214b65b2fccdde33426d49",
+      "title": "Rethinking the Nilgiris Biosphere Reserve",
+      "type": "StoryMap",
+      "owner": "prathikdesai28@gmail.com",
+      "url": "https://storymaps.arcgis.com/stories/4a35083db4214b65b2fccdde33426d49",
+      "item_page": "https://www.arcgis.com/home/item.html?id=4a35083db4214b65b2fccdde33426d49",
+      "snippet": "As wild animals adapt to a rapidly changing environment, humans need to understand the effects of our influence on this transformation.",
+      "description": null,
+      "modified_epoch": 1593063924000,
+      "access": "public",
+      "search_query": "\"Nilgiri Biosphere Reserve\" AND (forest OR reserve OR park)",
+      "review_status": "NOT_REVIEWED"
+    }
+  ],
+  "errors": [],
+  "important_note": "These are unverified leads. A matching title does not prove that a dataset contains the correct forest boundary. Check source authority, geographic coverage, date, geometry and licensing before use."
+}

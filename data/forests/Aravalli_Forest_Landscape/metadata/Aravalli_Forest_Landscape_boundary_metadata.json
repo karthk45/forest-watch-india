@@ -1,0 +1,234 @@
+{
+  "forest_name": "Aravalli Forest Landscape",
+  "forest_folder": "Aravalli_Forest_Landscape",
+  "states_or_regions": "Rajasthan and Haryana",
+  "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
+  "study_scope_status": "PARTIAL CANDIDATE — Rajasthan district forest blocks from the 19 districts listed in the state Aravalli guidelines; not a continuous range outline and excludes Haryana.",
+  "boundary_type": "Candidate collection of Rajasthan Forest Department forest-block polygons in 19 districts named in the Rajasthan Aravalli guidelines; not a continuous Aravalli range boundary and does not include Haryana",
+  "geometry_type": "FeatureCollection of Polygon/MultiPolygon forest-block features",
+  "boundary_files": [
+    "Aravalli_Forest_Landscape_Rajasthan_Ajmer_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Alwar_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Banswara_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Bharatpur_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Bhilwara_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Chittorgarh_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Dausa_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Dungarpur_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Jaipur_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Jhunjhunu_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Karauli_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Nagaur_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Pali_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Pratapgarh_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Rajsamand_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Sawai_Madhopur_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Sikar_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Sirohi_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_Udaipur_forest_blocks_source.kmz",
+    "Aravalli_Forest_Landscape_Rajasthan_19_District_Forest_Blocks_candidate.geojson",
+    "Aravalli_Forest_Landscape_Rajasthan_19_District_Forest_Blocks_candidate.kml",
+    "Aravalli_Forest_Landscape_Rajasthan_19_District_Forest_Blocks_candidate_coordinates.csv"
+  ],
+  "area_km2": null,
+  "perimeter_km": null,
+  "crs": "EPSG:4326 (KML longitude, latitude)",
+  "bounding_box": [
+    72.34593679480537,
+    23.08147024999999,
+    77.43411973296527,
+    28.29023173732849
+  ],
+  "polygon_count": 3044,
+  "source_dataset_name": "Districtwise Forest Blocks Google Earth KML archive collection",
+  "publishing_organisation": "Forest Department, Government of Rajasthan",
+  "dataset_date": "Mixed dates visible in source filenames; source page warns files are under development and not final",
+  "geometry_validation_result": "Basic coordinate ranges and ring closure passed. Overlap/deduplication and geometry topology are not evaluated.",
+  "source_verification_status": "Official Rajasthan Forest Department KML files retrieved; source page states digital boundaries are under development and for management purposes only.",
+  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "known_limitations": [
+    "No boundary was fabricated.",
+    "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
+    "A government source does not automatically establish a match to the project study area.",
+    "These polygons are all district forest-block features for 19 Rajasthan districts named in the Aravalli guidelines, not a clipped Aravalli-only extent.",
+    "No Haryana polygons are included.",
+    "The source department says the digital forest boundaries are under development and must not be considered final.",
+    "Summed component area is approximate and may double-count overlaps; no union area is reported.",
+    "The geometry collection is suitable for review and selection, not a final study AOI."
+  ],
+  "sources": [
+    {
+      "dataset_name": "Aravalli buffer thematic map, Ajmer district",
+      "organisation": "MoEFCC; Rajasthan Forest Department; Forest Survey of India",
+      "original_url": "https://moef.gov.in/uploads/pdf-uploads/pdf_682f0a92983b08Wall.pdf#page=171",
+      "dataset_type": "Government thematic map",
+      "boundary_category": "5 km Aravalli buffer and forest patches in Ajmer district",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Limited to Ajmer district and not a full Aravalli landscape boundary; no vector extracted."
+    },
+    {
+      "dataset_name": "Rajasthan State Biodiversity Board",
+      "organisation": "Rajasthan State Biodiversity Board",
+      "original_url": "https://environment.rajasthan.gov.in/content/environment/en/rajasthan-state-biodiversity-board/about-us/rajasthan-state-biodiversity-board-%28rsbb%29.html",
+      "dataset_type": "Government information page",
+      "boundary_category": "Regional context only",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Context does not define the project study boundary."
+    }
+  ],
+  "component_area_sum_km2_approx": 13795.5,
+  "district_source_inventory": [
+    {
+      "district": "Ajmer",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFAJMEr/AJMER.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Ajmer_forest_blocks_source.kmz",
+      "placemark_count": 190,
+      "polygon_placemark_count": 192,
+      "coordinate_segments": 19746
+    },
+    {
+      "district": "Alwar",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/Districtwise%20Forest%20Blocks%20a%20Google%20Earth/update/jaipur/ALWAR.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Alwar_forest_blocks_source.kmz",
+      "placemark_count": 396,
+      "polygon_placemark_count": 575,
+      "coordinate_segments": 43657
+    },
+    {
+      "district": "Banswara",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/Districtwise%20Forest%20Blocks%20a%20Google%20Earth/Territorial%20Area/new/BANSWARA21012025.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Banswara_forest_blocks_source.kmz",
+      "placemark_count": 189,
+      "polygon_placemark_count": 189,
+      "coordinate_segments": 22934
+    },
+    {
+      "district": "Bharatpur",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFBHARATPUR/BHARATPUR.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Bharatpur_forest_blocks_source.kmz",
+      "placemark_count": 46,
+      "polygon_placemark_count": 89,
+      "coordinate_segments": 17622
+    },
+    {
+      "district": "Bhilwara",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFAJMEr/BHILWARA.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Bhilwara_forest_blocks_source.kmz",
+      "placemark_count": 339,
+      "polygon_placemark_count": 547,
+      "coordinate_segments": 57212
+    },
+    {
+      "district": "Chittorgarh",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFUDAIPUR/CHITTORGARH.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Chittorgarh_forest_blocks_source.kmz",
+      "placemark_count": 156,
+      "polygon_placemark_count": 178,
+      "coordinate_segments": 14239
+    },
+    {
+      "district": "Dausa",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/Districtwise%20Forest%20Blocks%20a%20Google%20Earth/update/jaipur/DAUSA.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Dausa_forest_blocks_source.kmz",
+      "placemark_count": 49,
+      "polygon_placemark_count": 54,
+      "coordinate_segments": 14847
+    },
+    {
+      "district": "Dungarpur",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFUDAIPUR/DUNGARPUR%2011062024.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Dungarpur_forest_blocks_source.kmz",
+      "placemark_count": 92,
+      "polygon_placemark_count": 108,
+      "coordinate_segments": 19767
+    },
+    {
+      "district": "Jaipur",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/Districtwise%20Forest%20Blocks%20a%20Google%20Earth/update/jaipur/JAIPUR.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Jaipur_forest_blocks_source.kmz",
+      "placemark_count": 40,
+      "polygon_placemark_count": 44,
+      "coordinate_segments": 6004
+    },
+    {
+      "district": "Jhunjhunu",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/Districtwise%20Forest%20Blocks%20a%20Google%20Earth/update/jaipur/JHUNJHUNU.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Jhunjhunu_forest_blocks_source.kmz",
+      "placemark_count": 39,
+      "polygon_placemark_count": 44,
+      "coordinate_segments": 11774
+    },
+    {
+      "district": "Karauli",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFBHARATPUR/KARAULI.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Karauli_forest_blocks_source.kmz",
+      "placemark_count": 98,
+      "polygon_placemark_count": 108,
+      "coordinate_segments": 52224
+    },
+    {
+      "district": "Nagaur",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFAJMEr/NAGAUR.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Nagaur_forest_blocks_source.kmz",
+      "placemark_count": 78,
+      "polygon_placemark_count": 83,
+      "coordinate_segments": 8156
+    },
+    {
+      "district": "Pali",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/Districtwise%20Forest%20Blocks%20a%20Google%20Earth/update/jodhpur/PALI.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Pali_forest_blocks_source.kmz",
+      "placemark_count": 90,
+      "polygon_placemark_count": 102,
+      "coordinate_segments": 11652
+    },
+    {
+      "district": "Pratapgarh",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFUDAIPUR/PRATAPGARH%20dt.%2023.012.2022.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Pratapgarh_forest_blocks_source.kmz",
+      "placemark_count": 127,
+      "polygon_placemark_count": 130,
+      "coordinate_segments": 27024
+    },
+    {
+      "district": "Rajsamand",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFUDAIPUR/RAJSAMAND.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Rajsamand_forest_blocks_source.kmz",
+      "placemark_count": 90,
+      "polygon_placemark_count": 121,
+      "coordinate_segments": 10621
+    },
+    {
+      "district": "Sawai_Madhopur",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFBHARATPUR/SAWAI%20MADHOPUR.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Sawai_Madhopur_forest_blocks_source.kmz",
+      "placemark_count": 32,
+      "polygon_placemark_count": 50,
+      "coordinate_segments": 8263
+    },
+    {
+      "district": "Sikar",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFJAIPUR/SIKAR%2018.09.2026.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Sikar_forest_blocks_source.kmz",
+      "placemark_count": 102,
+      "polygon_placemark_count": 109,
+      "coordinate_segments": 22112
+    },
+    {
+      "district": "Sirohi",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFJODHPUR/SIROHI28052024.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Sirohi_forest_blocks_source.kmz",
+      "placemark_count": 73,
+      "polygon_placemark_count": 114,
+      "coordinate_segments": 47327
+    },
+    {
+      "district": "Udaipur",
+      "url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/UpdateKML/CCFUDAIPUR/UDAIPUR_09022023.kmz",
+      "archive": "Aravalli_Forest_Landscape_Rajasthan_Udaipur_forest_blocks_source.kmz",
+      "placemark_count": 198,
+      "polygon_placemark_count": 207,
+      "coordinate_segments": 29230
+    }
+  ]
+}

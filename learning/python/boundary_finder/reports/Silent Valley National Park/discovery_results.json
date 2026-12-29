@@ -1,0 +1,30 @@
+{
+  "forest": {
+    "name": "Silent Valley National Park",
+    "states": [
+      "Kerala"
+    ],
+    "status": "provisional"
+  },
+  "searched_at_utc": "2026-12-24T10:59:58.533580+00:00",
+  "catalogue": "ArcGIS Online public item catalogue",
+  "candidate_count": 1,
+  "candidates": [
+    {
+      "item_id": "ce497ab9b534485aa89181cc405f2e44",
+      "title": "5_Jaseem Hamza _ Silent Valley National Park",
+      "type": "Image",
+      "owner": "zzhou117_GISandData",
+      "url": "",
+      "item_page": "https://www.arcgis.com/home/item.html?id=ce497ab9b534485aa89181cc405f2e44",
+      "snippet": null,
+      "description": null,
+      "modified_epoch": 1714051824000,
+      "access": "public",
+      "search_query": "\"Silent Valley National Park\" AND (forest OR reserve OR park)",
+      "review_status": "NOT_REVIEWED"
+    }
+  ],
+  "errors": [],
+  "important_note": "These are unverified leads. A matching title does not prove that a dataset contains the correct forest boundary. Check source authority, geographic coverage, date, geometry and licensing before use."
+}

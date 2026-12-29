@@ -1,0 +1,63 @@
+{
+  "forest_name": "Dudhwa Forest Landscape",
+  "forest_folder": "Dudhwa_Forest_Landscape",
+  "states_or_regions": "Uttar Pradesh",
+  "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
+  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "boundary_type": "Candidate: National Park; Dudhwa",
+  "geometry_type": "Polygon",
+  "boundary_files": [
+    "NTCA_PA_TR_Corridor_Final_source.zip",
+    "Dudhwa_Forest_Landscape_NTCA_protected_area_candidate.kml",
+    "Dudhwa_Forest_Landscape_NTCA_protected_area_candidate.geojson",
+    "Dudhwa_Forest_Landscape_NTCA_protected_area_candidate_coordinates.csv"
+  ],
+  "area_km2": 772.979,
+  "perimeter_km": 207.428,
+  "crs": "EPSG:4326 (longitude, latitude)",
+  "bounding_box": [
+    80.46106719970703,
+    28.32213592529316,
+    80.9288101196289,
+    28.70105934143065
+  ],
+  "polygon_count": 1,
+  "source_dataset_name": "PA_TR_Corridor_Final.kml; feature Dudhwa",
+  "publishing_organisation": "National Tiger Conservation Authority, Government of India (NTCA)",
+  "dataset_date": "Archive URL path indicates 2022; dataset publication date not verified",
+  "geometry_validation_result": "Basic ring and coordinate checks passed; 4260 coordinate positions; full topology not evaluated.",
+  "source_verification_status": "NTCA government source; feature identity/attributes matched; explicit licence/reuse terms not confirmed",
+  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "known_limitations": [
+    "No boundary was fabricated.",
+    "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
+    "A government source does not automatically establish a match to the project study area.",
+    "This is the matched protected-area feature and is not necessarily the complete project forest landscape.",
+    "Area and perimeter are spherical geodesic estimates from source KML coordinates; not official gazetted area.",
+    "Full topological validity was not evaluated.",
+    "Calculated spherical area differs from NTCA REP_AREA=490.0 km2 by 282.979 km2 (57.75%); investigate geometry/topology before approval."
+  ],
+  "sources": [
+    {
+      "dataset_name": "Dudhwa National Park",
+      "organisation": "Uttar Pradesh Eco-Tourism Development Board",
+      "original_url": "https://upecoboard.up.gov.in/en/article/dudhwa-national-park",
+      "dataset_type": "Official information page",
+      "boundary_category": "National Park",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Official description and approximate park/buffer figures; not a vector and not the complete wider landscape."
+    },
+    {
+      "dataset_name": "Dudhwa Tiger Reserve MEE profile",
+      "organisation": "Wildlife Institute of India / MoEFCC",
+      "original_url": "https://mee-tr.wii.gov.in/Home/Geospatial/dudhwa-tiger-reserve",
+      "dataset_type": "Government research portal",
+      "boundary_category": "Tiger Reserve and component protected areas",
+      "retrieval_status": "Checked; see accompanying source CSV",
+      "verification_notes": "Provides component area and geographic context; no downloadable polygon found."
+    }
+  ],
+  "source_reported_area_km2": 490.0,
+  "area_estimate_difference_km2": 282.979,
+  "area_estimate_difference_percent": 57.75
+}
