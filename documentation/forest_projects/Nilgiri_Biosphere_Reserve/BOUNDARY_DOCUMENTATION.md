@@ -1,12 +1,20 @@
-# Boundary Documentation: Nilgiri_Biosphere_Reserve
+# Boundary Documentation: Nilgiri Biosphere Reserve
 
-- **Status:** Pending; no boundary file is documented here.
-- **Boundary type and intended use:** Pending.
-- **Authoritative source / custodian:** Pending.
-- **Source title, version, and access date:** Pending.
-- **Coordinate reference system:** Pending.
-- **File format and path:** Pending. Expected storage location: data/forests/Nilgiri_Biosphere_Reserve/boundary/.
-- **Geometry checks (validity, multipart, overlaps):** Pending.
-- **Known limitations and license / access terms:** Pending.
+- **Verification status:** ACCEPTED WITH LIMITATIONS
+- **Boundary category / scope:** UNESCO biosphere reserve GeoJSON with core, buffer, and transition features kept separately.
+- **Candidate file:** `data/forests/Nilgiri_Biosphere_Reserve/boundary/Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate.geojson`
+- **Source organisation:** UNESCO Biosphere and Geopark Resource Hub
+- **Source dataset:** Nilgiri Biosphere Reserve simplified shapefile GeoJSON
+- **Source URL:** https://bioportalstprod.blob.core.windows.net/portal-media-public/BR/INNi2000/simplified_shapefile.geojson
+- **Publication date/version:** Not stated
+- **Source CRS:** EPSG:4326 (longitude, latitude); GeoJSON has no embedded CRS declaration and is interpreted using the standard geographic coordinate convention.
+- **Geometry:** MultiPolygon; 3 feature(s), 20 polygon part(s); 0 empty and 0 invalid feature(s).
+- **File and geometry checks:** Python/Shapely read succeeded; coordinates in longitude/latitude ranges: PASS; broad expected-region check (74,79,9,14 WGS84 bounds): PASS; geometry validity: PASS.
+- **Measurement CRS:** EPSG:32643 (local UTM zone selected from data extent).
+- **Approximate area:** 6326.278 km², sum of feature areas; overlaps may be counted more than once.
+- **Approximate perimeter:** 2510.029 km, sum of feature perimeters; shared edges may be counted more than once.
+- **Bounding box:** `[west, south, east, north]` = `[76.005198, 10.819808, 77.235968, 12.259748]`.
+- **Known limitations:** Three zones remain distinct. Simplified source geometry; measured total differs from the UNESCO reference total. Review geometry/totals before analysis.
+- **Next use:** Suitable for the student project at the stated scope; source/legal review may still be needed before production interpretation.
 
-Do not create or use a substitute boundary until its provenance and suitability are verified. Record any reprojection or geometry repair as a processing step.
+Measurements are approximate project QA values, not official notified areas. Source datasets were not modified.

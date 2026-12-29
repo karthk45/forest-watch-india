@@ -3,7 +3,7 @@
   "forest_folder": "Nallamala_Forest",
   "states_or_regions": "Andhra Pradesh and Telangana",
   "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
-  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "study_scope_status": "PENDING \u2014 study boundary definition not finalized",
   "boundary_type": "Candidate only: Reserved forest block; Amrabad; candidate only",
   "geometry_type": "Polygon",
   "boundary_files": [
@@ -12,14 +12,14 @@
     "Nallamala_Forest_Amrabad_Reserved_Forest_candidate_coordinates.csv",
     "Nallamala_Forest_Amrabad_Reserved_Forest_candidate_source_response.json"
   ],
-  "area_km2": 1902.555,
-  "perimeter_km": 466.545,
-  "crs": "EPSG:4326 (longitude, latitude)",
+  "area_km2": 1896.988,
+  "perimeter_km": 465.959,
+  "crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
   "bounding_box": [
-    78.48981279915911,
-    16.009583007000455,
-    79.23198636105494,
-    16.53166232873448
+    78.489813,
+    16.009583,
+    79.231986,
+    16.531662
   ],
   "polygon_count": 1,
   "source_dataset_name": "Forest Boundary service: Amrabad Reserved Forest feature",
@@ -27,14 +27,16 @@
   "dataset_date": "Layer date not stated",
   "geometry_validation_result": "Basic coordinate/ring checks passed; 6586 coordinate positions. Full topological validity not evaluated.",
   "source_verification_status": "Government TGRAC feature layer verified; feature scope is Amrabad Reserved Forest only",
-  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "final_approval_status": "CANDIDATE \u2014 NOT APPROVED",
   "known_limitations": [
     "No boundary was fabricated.",
     "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
     "A government source does not automatically establish a match to the project study area.",
     "Candidate geometry is not the complete project study area.",
     "Area and perimeter are approximate spherical geodesic calculations from EPSG:4326 coordinates; not official gazetted values.",
-    "Full topological validity has not been checked with a GIS geometry library."
+    "Full topological validity has not been checked with a GIS geometry library.",
+    "Usable Amrabad component only; it must not be presented as the complete Nallamala forest boundary.",
+    "Usable Amrabad component only; do not label it as the complete Nallamala forest boundary."
   ],
   "sources": [
     {
@@ -55,5 +57,50 @@
       "retrieval_status": "Checked; see accompanying source CSV",
       "verification_notes": "Protected-area context only; not assumed identical to the wider Nallamala landscape."
     }
-  ]
+  ],
+  "feature_count": 1,
+  "basic_verification": {
+    "date": "2026-12-28",
+    "status": "ACCEPTED WITH LIMITATIONS",
+    "boundary_file": "data/forests/Nallamala_Forest/boundary/Nallamala_Forest_Amrabad_Reserved_Forest_candidate.geojson",
+    "python_readable": true,
+    "geometry_types": {
+      "Polygon": 1
+    },
+    "feature_count": 1,
+    "polygon_parts": 1,
+    "empty_geometry_count": 0,
+    "invalid_feature_count": 0,
+    "coordinate_range_check": "PASS",
+    "broad_location_check": "PASS",
+    "measurement_crs": "EPSG:32644",
+    "area_method": "Projected area; feature areas summed, so overlaps may be double-counted.",
+    "perimeter_method": "Projected feature perimeters summed; shared edges may be counted more than once."
+  },
+  "project_status": "ACCEPTED WITH LIMITATIONS",
+  "aoi": {
+    "generated_on": "2026-12-28",
+    "forest_id": "Nallamala_Forest",
+    "forest_name": "Nallamala Forest",
+    "source_boundary_filename": "Nallamala_Forest_Amrabad_Reserved_Forest_candidate.geojson",
+    "source_boundary_path": "data/forests/Nallamala_Forest/boundary/Nallamala_Forest_Amrabad_Reserved_Forest_candidate.geojson",
+    "generated_aoi_filename": "Nallamala_Forest_AOI.geojson",
+    "generated_aoi_path": "data/forests/Nallamala_Forest/boundary/Nallamala_Forest_AOI.geojson",
+    "geometry_type": "FeatureCollection (Polygon)",
+    "feature_count": 1,
+    "polygon_count": 1,
+    "crs": "EPSG:4326",
+    "source_crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
+    "approximate_area_km2": 1896.988,
+    "area_measurement_crs": "EPSG:32644",
+    "bounding_box_west_south_east_north": [
+      78.489813,
+      16.009583,
+      79.231986,
+      16.531662
+    ],
+    "validation_status": "PASS - reopened successfully; valid non-empty Polygon/MultiPolygon; EPSG:4326 coordinate ranges; exact source geometry preserved; awaiting manual cross-check",
+    "geometry_repaired": false,
+    "known_geographical_limitations": "Amrabad Reserved Forest candidate only; not the entire Nallamala Forest."
+  }
 }

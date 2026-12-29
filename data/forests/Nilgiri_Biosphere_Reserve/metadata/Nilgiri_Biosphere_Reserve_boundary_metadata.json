@@ -3,23 +3,23 @@
   "forest_folder": "Nilgiri_Biosphere_Reserve",
   "states_or_regions": "Tamil Nadu, Kerala and Karnataka",
   "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
-  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "study_scope_status": "PENDING \u2014 study boundary definition not finalized",
   "boundary_type": "Candidate: UNESCO-designated Nilgiri Biosphere Reserve boundary",
-  "geometry_type": "Polygon features in a FeatureCollection (Buffer, Core and Transition zones)",
+  "geometry_type": "MultiPolygon",
   "boundary_files": [
     "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate_source_response.geojson",
     "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate.geojson",
     "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate.kml",
     "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate_coordinates.csv"
   ],
-  "area_km2": 6351.491,
-  "perimeter_km": 2514.63,
-  "crs": "EPSG:4326 (longitude, latitude)",
+  "area_km2": 6326.278,
+  "perimeter_km": 2510.029,
+  "crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
   "bounding_box": [
-    76.0051983638003,
-    10.819808237859935,
-    77.2359684636603,
-    12.259747817375343
+    76.005198,
+    10.819808,
+    77.235968,
+    12.259748
   ],
   "polygon_count": 20,
   "source_dataset_name": "Nilgiri Biosphere Reserve simplified shapefile GeoJSON",
@@ -27,7 +27,7 @@
   "dataset_date": "Not stated",
   "geometry_validation_result": "Basic ring and coordinate checks passed for all three zonation features; full topology not evaluated.",
   "source_verification_status": "UNESCO site API identifies Nilgiri as a biosphere reserve and provides simplified GeoJSON for its three zonation features; explicit reuse terms not confirmed.",
-  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "final_approval_status": "CANDIDATE \u2014 NOT APPROVED",
   "known_limitations": [
     "No boundary was fabricated.",
     "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
@@ -36,7 +36,9 @@
     "UNESCO resource is explicitly simplified; positional precision may be reduced.",
     "Area and perimeter are spherical geodesic estimates from EPSG:4326 coordinates.",
     "UNESCO API attributes total_area=552000 ha (5,520 km2); calculated area from the simplified zone polygons is 6351.491 km2, so the source geometry has a material coverage/area discrepancy and must not be approved until reconciled.",
-    "Areas are summed across zone features; topology/overlap was not evaluated."
+    "Areas are summed across zone features; topology/overlap was not evaluated.",
+    "Zones are preserved as separate features. Combined measured area is approximate and differs from the UNESCO figure; candidate is suitable for visualization and project review, with source geometry and totals to be checked before analysis.",
+    "Three zones remain distinct. Simplified source geometry; measured total differs from the UNESCO reference total. Review geometry/totals before analysis."
   ],
   "sources": [
     {
@@ -62,5 +64,50 @@
     "Buffer": 3726.129,
     "Core": 1363.911,
     "Transition": 1261.451
+  },
+  "feature_count": 3,
+  "basic_verification": {
+    "date": "2026-12-28",
+    "status": "ACCEPTED WITH LIMITATIONS",
+    "boundary_file": "data/forests/Nilgiri_Biosphere_Reserve/boundary/Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate.geojson",
+    "python_readable": true,
+    "geometry_types": {
+      "MultiPolygon": 3
+    },
+    "feature_count": 3,
+    "polygon_parts": 20,
+    "empty_geometry_count": 0,
+    "invalid_feature_count": 0,
+    "coordinate_range_check": "PASS",
+    "broad_location_check": "PASS",
+    "measurement_crs": "EPSG:32643",
+    "area_method": "Projected area; feature areas summed, so overlaps may be double-counted.",
+    "perimeter_method": "Projected feature perimeters summed; shared edges may be counted more than once."
+  },
+  "project_status": "ACCEPTED WITH LIMITATIONS",
+  "aoi": {
+    "generated_on": "2026-12-28",
+    "forest_id": "Nilgiri_Biosphere_Reserve",
+    "forest_name": "Nilgiri Biosphere Reserve",
+    "source_boundary_filename": "Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate.geojson",
+    "source_boundary_path": "data/forests/Nilgiri_Biosphere_Reserve/boundary/Nilgiri_Biosphere_Reserve_UNESCO_Biosphere_Reserve_candidate.geojson",
+    "generated_aoi_filename": "Nilgiri_Biosphere_Reserve_AOI.geojson",
+    "generated_aoi_path": "data/forests/Nilgiri_Biosphere_Reserve/boundary/Nilgiri_Biosphere_Reserve_AOI.geojson",
+    "geometry_type": "FeatureCollection (MultiPolygon)",
+    "feature_count": 3,
+    "polygon_count": 20,
+    "crs": "EPSG:4326",
+    "source_crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
+    "approximate_area_km2": 6326.279,
+    "area_measurement_crs": "EPSG:32643",
+    "bounding_box_west_south_east_north": [
+      76.005198,
+      10.819808,
+      77.235968,
+      12.259748
+    ],
+    "validation_status": "PASS - reopened successfully; valid non-empty Polygon/MultiPolygon; EPSG:4326 coordinate ranges; exact source geometry preserved; awaiting manual cross-check",
+    "geometry_repaired": false,
+    "known_geographical_limitations": "Core, buffer, and transition-zone features preserved separately."
   }
 }

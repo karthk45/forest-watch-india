@@ -3,7 +3,7 @@
   "forest_folder": "Great_Himalayan_National_Park",
   "states_or_regions": "Himachal Pradesh",
   "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
-  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "study_scope_status": "PENDING \u2014 study boundary definition not finalized",
   "boundary_type": "Candidate: National Park; Great Himalayan",
   "geometry_type": "MultiPolygon",
   "boundary_files": [
@@ -12,14 +12,14 @@
     "Great_Himalayan_National_Park_NTCA_protected_area_candidate.geojson",
     "Great_Himalayan_National_Park_NTCA_protected_area_candidate_coordinates.csv"
   ],
-  "area_km2": 832.042,
-  "perimeter_km": 213.207,
-  "crs": "EPSG:4326 (longitude, latitude)",
+  "area_km2": 832.019,
+  "perimeter_km": 213.272,
+  "crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
   "bounding_box": [
-    77.34339332580566,
-    31.63376426696768,
-    77.86592292785645,
-    31.94763374328618
+    77.343393,
+    31.633764,
+    77.865923,
+    31.947634
   ],
   "polygon_count": 2,
   "source_dataset_name": "PA_TR_Corridor_Final.kml; feature Great Himalayan",
@@ -27,7 +27,7 @@
   "dataset_date": "Archive URL path indicates 2022; dataset publication date not verified",
   "geometry_validation_result": "Basic ring and coordinate checks passed; 4131 coordinate positions; full topology not evaluated.",
   "source_verification_status": "NTCA government source; feature identity/attributes matched; explicit licence/reuse terms not confirmed",
-  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "final_approval_status": "CANDIDATE \u2014 NOT APPROVED",
   "known_limitations": [
     "No boundary was fabricated.",
     "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
@@ -35,7 +35,9 @@
     "This is the matched protected-area feature and is not necessarily the complete project forest landscape.",
     "Area and perimeter are spherical geodesic estimates from source KML coordinates; not official gazetted area.",
     "Full topological validity was not evaluated.",
-    "Calculated spherical area differs from NTCA REP_AREA=754.5 km2 by 77.542 km2 (10.28%); investigate geometry/topology before approval."
+    "Calculated spherical area differs from NTCA REP_AREA=754.5 km2 by 77.542 km2 (10.28%); investigate geometry/topology before approval.",
+    "Candidate National Park boundary; calculated area differs from the NTCA reported value (about 832 km\u00b2 vs 754.5 km\u00b2). Verify source feature and use scope before production.",
+    "Area estimate differs from the NTCA attribute (about 832 km\u00b2 in this projected check versus 754.5 km\u00b2 reported); review the source geometry before production use."
   ],
   "sources": [
     {
@@ -59,5 +61,50 @@
   ],
   "source_reported_area_km2": 754.5,
   "area_estimate_difference_km2": 77.542,
-  "area_estimate_difference_percent": 10.28
+  "area_estimate_difference_percent": 10.28,
+  "feature_count": 1,
+  "basic_verification": {
+    "date": "2026-12-28",
+    "status": "ACCEPTED WITH LIMITATIONS",
+    "boundary_file": "data/forests/Great_Himalayan_National_Park/boundary/Great_Himalayan_National_Park_NTCA_protected_area_candidate.geojson",
+    "python_readable": true,
+    "geometry_types": {
+      "MultiPolygon": 1
+    },
+    "feature_count": 1,
+    "polygon_parts": 2,
+    "empty_geometry_count": 0,
+    "invalid_feature_count": 0,
+    "coordinate_range_check": "PASS",
+    "broad_location_check": "PASS",
+    "measurement_crs": "EPSG:32643",
+    "area_method": "Projected area; feature areas summed, so overlaps may be double-counted.",
+    "perimeter_method": "Projected feature perimeters summed; shared edges may be counted more than once."
+  },
+  "project_status": "ACCEPTED WITH LIMITATIONS",
+  "aoi": {
+    "generated_on": "2026-12-28",
+    "forest_id": "Great_Himalayan_National_Park",
+    "forest_name": "Great Himalayan National Park",
+    "source_boundary_filename": "Great_Himalayan_National_Park_NTCA_protected_area_candidate.geojson",
+    "source_boundary_path": "data/forests/Great_Himalayan_National_Park/boundary/Great_Himalayan_National_Park_NTCA_protected_area_candidate.geojson",
+    "generated_aoi_filename": "Great_Himalayan_National_Park_AOI.geojson",
+    "generated_aoi_path": "data/forests/Great_Himalayan_National_Park/boundary/Great_Himalayan_National_Park_AOI.geojson",
+    "geometry_type": "FeatureCollection (MultiPolygon)",
+    "feature_count": 1,
+    "polygon_count": 2,
+    "crs": "EPSG:4326",
+    "source_crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
+    "approximate_area_km2": 832.019,
+    "area_measurement_crs": "EPSG:32643",
+    "bounding_box_west_south_east_north": [
+      77.343393,
+      31.633764,
+      77.865923,
+      31.947634
+    ],
+    "validation_status": "PASS - reopened successfully; valid non-empty Polygon/MultiPolygon; EPSG:4326 coordinate ranges; exact source geometry preserved; awaiting manual cross-check",
+    "geometry_repaired": false,
+    "known_geographical_limitations": "Great Himalayan National Park protected-area candidate; scope is the National Park."
+  }
 }

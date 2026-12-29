@@ -3,7 +3,7 @@
   "forest_folder": "Dudhwa_Forest_Landscape",
   "states_or_regions": "Uttar Pradesh",
   "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
-  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "study_scope_status": "PENDING \u2014 study boundary definition not finalized",
   "boundary_type": "Candidate: National Park; Dudhwa",
   "geometry_type": "Polygon",
   "boundary_files": [
@@ -12,14 +12,14 @@
     "Dudhwa_Forest_Landscape_NTCA_protected_area_candidate.geojson",
     "Dudhwa_Forest_Landscape_NTCA_protected_area_candidate_coordinates.csv"
   ],
-  "area_km2": 772.979,
-  "perimeter_km": 207.428,
-  "crs": "EPSG:4326 (longitude, latitude)",
+  "area_km2": 771.276,
+  "perimeter_km": 207.186,
+  "crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
   "bounding_box": [
-    80.46106719970703,
-    28.32213592529316,
-    80.9288101196289,
-    28.70105934143065
+    80.461067,
+    28.322136,
+    80.92881,
+    28.701059
   ],
   "polygon_count": 1,
   "source_dataset_name": "PA_TR_Corridor_Final.kml; feature Dudhwa",
@@ -27,7 +27,7 @@
   "dataset_date": "Archive URL path indicates 2022; dataset publication date not verified",
   "geometry_validation_result": "Basic ring and coordinate checks passed; 4260 coordinate positions; full topology not evaluated.",
   "source_verification_status": "NTCA government source; feature identity/attributes matched; explicit licence/reuse terms not confirmed",
-  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "final_approval_status": "CANDIDATE \u2014 NOT APPROVED",
   "known_limitations": [
     "No boundary was fabricated.",
     "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
@@ -35,7 +35,9 @@
     "This is the matched protected-area feature and is not necessarily the complete project forest landscape.",
     "Area and perimeter are spherical geodesic estimates from source KML coordinates; not official gazetted area.",
     "Full topological validity was not evaluated.",
-    "Calculated spherical area differs from NTCA REP_AREA=490.0 km2 by 282.979 km2 (57.75%); investigate geometry/topology before approval."
+    "Calculated spherical area differs from NTCA REP_AREA=490.0 km2 by 282.979 km2 (57.75%); investigate geometry/topology before approval.",
+    "The park is only one component of the broader landscape; candidate area also differs from the reported park area. Use only when the study scope is explicitly Dudhwa National Park.",
+    "Only one component of the broader landscape; calculated area also differs from reported park area. Use only with the National Park scope label."
   ],
   "sources": [
     {
@@ -59,5 +61,50 @@
   ],
   "source_reported_area_km2": 490.0,
   "area_estimate_difference_km2": 282.979,
-  "area_estimate_difference_percent": 57.75
+  "area_estimate_difference_percent": 57.75,
+  "feature_count": 1,
+  "basic_verification": {
+    "date": "2026-12-28",
+    "status": "ACCEPTED WITH LIMITATIONS",
+    "boundary_file": "data/forests/Dudhwa_Forest_Landscape/boundary/Dudhwa_Forest_Landscape_NTCA_protected_area_candidate.geojson",
+    "python_readable": true,
+    "geometry_types": {
+      "Polygon": 1
+    },
+    "feature_count": 1,
+    "polygon_parts": 1,
+    "empty_geometry_count": 0,
+    "invalid_feature_count": 0,
+    "coordinate_range_check": "PASS",
+    "broad_location_check": "PASS",
+    "measurement_crs": "EPSG:32644",
+    "area_method": "Projected area; feature areas summed, so overlaps may be double-counted.",
+    "perimeter_method": "Projected feature perimeters summed; shared edges may be counted more than once."
+  },
+  "project_status": "ACCEPTED WITH LIMITATIONS",
+  "aoi": {
+    "generated_on": "2026-12-28",
+    "forest_id": "Dudhwa_Forest_Landscape",
+    "forest_name": "Dudhwa Forest Landscape",
+    "source_boundary_filename": "Dudhwa_Forest_Landscape_NTCA_protected_area_candidate.geojson",
+    "source_boundary_path": "data/forests/Dudhwa_Forest_Landscape/boundary/Dudhwa_Forest_Landscape_NTCA_protected_area_candidate.geojson",
+    "generated_aoi_filename": "Dudhwa_Forest_Landscape_AOI.geojson",
+    "generated_aoi_path": "data/forests/Dudhwa_Forest_Landscape/boundary/Dudhwa_Forest_Landscape_AOI.geojson",
+    "geometry_type": "FeatureCollection (Polygon)",
+    "feature_count": 1,
+    "polygon_count": 1,
+    "crs": "EPSG:4326",
+    "source_crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
+    "approximate_area_km2": 771.276,
+    "area_measurement_crs": "EPSG:32644",
+    "bounding_box_west_south_east_north": [
+      80.461067,
+      28.322136,
+      80.92881,
+      28.701059
+    ],
+    "validation_status": "PASS - reopened successfully; valid non-empty Polygon/MultiPolygon; EPSG:4326 coordinate ranges; exact source geometry preserved; awaiting manual cross-check",
+    "geometry_repaired": false,
+    "known_geographical_limitations": "Dudhwa National Park candidate only; not the entire Dudhwa Forest Landscape."
+  }
 }

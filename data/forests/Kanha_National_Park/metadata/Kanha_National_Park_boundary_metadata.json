@@ -12,22 +12,22 @@
     "Kanha_National_Park_NTCA_National_Park_candidate.kml",
     "Kanha_National_Park_NTCA_National_Park_candidate_coordinates.csv"
   ],
-  "area_km2": 936.367,
-  "perimeter_km": 265.458,
-  "crs": "EPSG:4326 (longitude, latitude)",
+  "area_km2": 933.245,
+  "perimeter_km": 265.011,
+  "crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
   "bounding_box": [
-    80.50250244140622,
-    22.04760932922389,
-    81.04667663574216,
-    22.41766929626479
+    80.502502,
+    22.047609,
+    81.046677,
+    22.417669
   ],
   "polygon_count": 1,
-  "source_dataset_name": "PA_TR_Corridor_Final.kml — Kanha feature",
+  "source_dataset_name": "PA_TR_Corridor_Final.kml \u2014 Kanha feature",
   "publishing_organisation": "National Tiger Conservation Authority, Government of India",
   "dataset_date": "NTCA archive URL path contains 2022; exact dataset date not verified",
   "geometry_validation_result": "Basic ring closure, coordinate-range and non-empty checks passed for 2288 coordinate positions. Full topology not evaluated.",
   "source_verification_status": "NTCA government archive and Kanha feature verified; independent Madhya Pradesh government area references reviewed. NTCA explicitly disclaims warranty of accuracy/completeness/currency.",
-  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "final_approval_status": "CANDIDATE \u2014 NOT APPROVED",
   "source_reported_area_km2": 941.793,
   "cross_reference_area_km2": 940.0,
   "area_estimate_difference_vs_ntca_km2": -5.426,
@@ -37,6 +37,53 @@
     "The source geometry is from an NTCA KML; NTCA warns that it does not guarantee accuracy, completeness, currency, or suitability.",
     "Area and perimeter are spherical geodesic estimates from the source EPSG:4326 coordinates, not official area measurements.",
     "The calculated area is approximately 936.37 km2, compared with NTCA REP_AREA 941.793 km2 and Madhya Pradesh government references of approximately 940 km2; discrepancy is small but still requires GIS topology and official map review.",
-    "Explicit reuse licence for the KML is not stated in the source catalogue."
-  ]
+    "Explicit reuse licence for the KML is not stated in the source catalogue.",
+    "Candidate National Park boundary only. The full Tiger Reserve includes a wider area; final source and legal-boundary review remains pending.",
+    "The reserve is broader than the Park polygon. Candidate source carries an NTCA accuracy/completeness/currency disclaimer; preserve the Park scope."
+  ],
+  "feature_count": 1,
+  "basic_verification": {
+    "date": "2026-12-28",
+    "status": "ACCEPTED WITH LIMITATIONS",
+    "boundary_file": "data/forests/Kanha_National_Park/boundary/Kanha_National_Park_NTCA_National_Park_candidate.geojson",
+    "python_readable": true,
+    "geometry_types": {
+      "Polygon": 1
+    },
+    "feature_count": 1,
+    "polygon_parts": 1,
+    "empty_geometry_count": 0,
+    "invalid_feature_count": 0,
+    "coordinate_range_check": "PASS",
+    "broad_location_check": "PASS",
+    "measurement_crs": "EPSG:32644",
+    "area_method": "Projected area; feature areas summed, so overlaps may be double-counted.",
+    "perimeter_method": "Projected feature perimeters summed; shared edges may be counted more than once."
+  },
+  "project_status": "ACCEPTED WITH LIMITATIONS",
+  "aoi": {
+    "generated_on": "2026-12-28",
+    "forest_id": "Kanha_National_Park",
+    "forest_name": "Kanha National Park",
+    "source_boundary_filename": "Kanha_National_Park_NTCA_National_Park_candidate.geojson",
+    "source_boundary_path": "data/forests/Kanha_National_Park/boundary/Kanha_National_Park_NTCA_National_Park_candidate.geojson",
+    "generated_aoi_filename": "Kanha_National_Park_AOI.geojson",
+    "generated_aoi_path": "data/forests/Kanha_National_Park/boundary/Kanha_National_Park_AOI.geojson",
+    "geometry_type": "FeatureCollection (Polygon)",
+    "feature_count": 1,
+    "polygon_count": 1,
+    "crs": "EPSG:4326",
+    "source_crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
+    "approximate_area_km2": 933.245,
+    "area_measurement_crs": "EPSG:32644",
+    "bounding_box_west_south_east_north": [
+      80.502502,
+      22.047609,
+      81.046677,
+      22.417669
+    ],
+    "validation_status": "PASS - reopened successfully; valid non-empty Polygon/MultiPolygon; EPSG:4326 coordinate ranges; exact source geometry preserved; awaiting manual cross-check",
+    "geometry_repaired": false,
+    "known_geographical_limitations": "Kanha National Park candidate only; not the entire Kanha Tiger Reserve."
+  }
 }

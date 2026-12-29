@@ -3,7 +3,7 @@
   "forest_folder": "Pichavaram_Mangrove_Forest",
   "states_or_regions": "Tamil Nadu",
   "collection_timestamp_utc": "2026-12-27T06:14:08+00:00",
-  "study_scope_status": "PENDING — study boundary definition not finalized",
+  "study_scope_status": "PENDING \u2014 study boundary definition not finalized",
   "boundary_type": "Candidate: Tamil Nadu State Wetlands Authority Ramsar site polygon",
   "geometry_type": "MultiPolygon",
   "boundary_files": [
@@ -16,14 +16,14 @@
     "Pichavaram_Mangrove_Forest_TNSWA_Ramsar_candidate.kml",
     "Pichavaram_Mangrove_Forest_TNSWA_Ramsar_candidate_coordinates.csv"
   ],
-  "area_km2": 14.845,
-  "perimeter_km": 24.293,
-  "crs": "EPSG:4326 (longitude, latitude; qgis2web GeoJSON CRS84)",
+  "area_km2": 14.781,
+  "perimeter_km": 24.224,
+  "crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
   "bounding_box": [
-    79.7666987280001,
-    11.407245889,
-    79.8091184200001,
-    11.466763697
+    79.766699,
+    11.407246,
+    79.809118,
+    11.466764
   ],
   "polygon_count": 1,
   "source_dataset_name": "RamsarBoundary_2.js feature Pichavaram Mangrove",
@@ -31,7 +31,7 @@
   "dataset_date": "2022 designation",
   "geometry_validation_result": "Basic ring/coordinate checks passed; 300 coordinate rows; full topology not evaluated.",
   "source_verification_status": "Official TN State Wetlands Authority web map feature retrieved; reuse terms not confirmed",
-  "final_approval_status": "CANDIDATE — NOT APPROVED",
+  "final_approval_status": "CANDIDATE \u2014 NOT APPROVED",
   "known_limitations": [
     "No boundary was fabricated.",
     "Protected-area, reserve-forest, wetland-site, administrative and broad landscape boundaries are distinct categories.",
@@ -40,7 +40,9 @@
     "Area and perimeter are approximate spherical geodesic calculations from EPSG:4326 coordinates; not official gazetted values.",
     "Full topological validity has not been checked with a GIS geometry library.",
     "This is the official Ramsar wetland site boundary, not confirmed identical to mangrove forest cover or the final study AOI.",
-    "Area/perimeter are spherical geodesic estimates from source coordinates."
+    "Area/perimeter are spherical geodesic estimates from source coordinates.",
+    "Basic checks passed and area is approximately 14.8 km\u00b2. Ramsar wetland site does not establish the full forest-cover boundary; use with that scope label.",
+    "A Ramsar wetland site is not automatically the complete mangrove forest-cover boundary. Use with the wetland-site scope label."
   ],
   "sources": [
     {
@@ -73,5 +75,50 @@
       ],
       "approval_status": "Not approved; publisher/licence confirmation needed."
     }
-  ]
+  ],
+  "feature_count": 1,
+  "basic_verification": {
+    "date": "2026-12-28",
+    "status": "ACCEPTED WITH LIMITATIONS",
+    "boundary_file": "data/forests/Pichavaram_Mangrove_Forest/boundary/Pichavaram_Mangrove_Forest_TNSWA_Ramsar_candidate.geojson",
+    "python_readable": true,
+    "geometry_types": {
+      "MultiPolygon": 1
+    },
+    "feature_count": 1,
+    "polygon_parts": 1,
+    "empty_geometry_count": 0,
+    "invalid_feature_count": 0,
+    "coordinate_range_check": "PASS",
+    "broad_location_check": "PASS",
+    "measurement_crs": "EPSG:32644",
+    "area_method": "Projected area; feature areas summed, so overlaps may be double-counted.",
+    "perimeter_method": "Projected feature perimeters summed; shared edges may be counted more than once."
+  },
+  "project_status": "ACCEPTED WITH LIMITATIONS",
+  "aoi": {
+    "generated_on": "2026-12-28",
+    "forest_id": "Pichavaram_Mangrove_Forest",
+    "forest_name": "Pichavaram Mangrove Forest",
+    "source_boundary_filename": "Pichavaram_Mangrove_Forest_TNSWA_Ramsar_candidate.geojson",
+    "source_boundary_path": "data/forests/Pichavaram_Mangrove_Forest/boundary/Pichavaram_Mangrove_Forest_TNSWA_Ramsar_candidate.geojson",
+    "generated_aoi_filename": "Pichavaram_Mangrove_Forest_AOI.geojson",
+    "generated_aoi_path": "data/forests/Pichavaram_Mangrove_Forest/boundary/Pichavaram_Mangrove_Forest_AOI.geojson",
+    "geometry_type": "FeatureCollection (MultiPolygon)",
+    "feature_count": 1,
+    "polygon_count": 1,
+    "crs": "EPSG:4326",
+    "source_crs": "EPSG:4326 (source GeoJSON/KML coordinates)",
+    "approximate_area_km2": 14.781,
+    "area_measurement_crs": "EPSG:32644",
+    "bounding_box_west_south_east_north": [
+      79.766699,
+      11.407246,
+      79.809118,
+      11.466764
+    ],
+    "validation_status": "PASS - reopened successfully; valid non-empty Polygon/MultiPolygon; EPSG:4326 coordinate ranges; exact source geometry preserved; awaiting manual cross-check",
+    "geometry_repaired": false,
+    "known_geographical_limitations": "Tamil Nadu State Wetlands Authority Ramsar wetland-site boundary; not automatically the full mangrove forest extent."
+  }
 }
