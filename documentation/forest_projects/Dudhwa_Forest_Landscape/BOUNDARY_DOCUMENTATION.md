@@ -1,7 +1,9 @@
 # Boundary Documentation: Dudhwa Forest Landscape
 
 - **Verification status:** ACCEPTED WITH LIMITATIONS
-- **Boundary category / scope:** NTCA Dudhwa National Park polygon, not the full Dudhwa Forest Landscape.
+- **Selected boundary category / scope:** Dudhwa National Park only, not the wider Dudhwa Forest Landscape.
+- **Current readiness:** NEEDS FIX. The existing candidate measures approximately 771.276 km², while the NTCA notification reports 490.29 km² for the National Park. This mismatch is unresolved, and the published National Park extent is below the project’s 500 km² minimum.
+- **AOI status:** `Dudhwa_Forest_Landscape_AOI.geojson` is a geometrically valid EPSG:4326 candidate, but it is not approved as a scope-correct AOI. Do not use it as a finalized study boundary until the source geometry and scope are reconciled.
 - **Candidate file:** `data/forests/Dudhwa_Forest_Landscape/boundary/Dudhwa_Forest_Landscape_NTCA_protected_area_candidate.geojson`
 - **Source organisation:** National Tiger Conservation Authority, Government of India (NTCA)
 - **Source dataset:** PA_TR_Corridor_Final.kml; feature Dudhwa

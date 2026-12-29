@@ -1,0 +1,69 @@
+{
+  "forest_id": "Sariska_Tiger_Reserve",
+  "official_name": "Sariska Tiger Reserve",
+  "alternative_names": [],
+  "state": "Rajasthan",
+  "districts": [
+    "Alwar",
+    "Jaipur Rural",
+    "Kotputli-Behror"
+  ],
+  "ecosystem": "Dry deciduous and thorn forest",
+  "protected_area_category": "Tiger Reserve",
+  "selected_scope": "Sariska Tiger Reserve",
+  "official_published_area_km2": 1213.34,
+  "gis_candidate_area_km2": 1249.027,
+  "measurement_crs": "EPSG:32643",
+  "candidate_perimeter_km": 359.462,
+  "bounding_box_west_south_east_north": [
+    76.14750862,
+    27.05733681,
+    76.61262703,
+    27.70915413
+  ],
+  "geometry_types": {
+    "Polygon": 1
+  },
+  "feature_count": 1,
+  "polygon_count": 1,
+  "disconnected_polygon_count": 1,
+  "original_crs": "EPSG:4326",
+  "final_crs": "EPSG:4326",
+  "source_organisation": "Rajasthan Forest Department",
+  "source_dataset": "Sariska Tiger Reserve KML (listing dated 2018-07-31)",
+  "source_url": "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Forest%20Development/Districtwise%20Forest%20Blocks%20a%20Google%20Earth/tigerreserve/Sariska%20Tiger%20Reserve.kmz",
+  "official_area_reference_url": "https://forest.rajasthan.gov.in/content/raj/forest/en/aboutus/departmental-wings/wildlife/details-of-protected-area-.html",
+  "original_source_filename": "Sariska_Tiger_Reserve_source.kmz",
+  "access_date": "2026-12-29",
+  "candidate_files": [
+    "Sariska_Tiger_Reserve_boundary_candidate.geojson",
+    "Sariska_Tiger_Reserve_boundary_candidate.kml",
+    "Sariska_Tiger_Reserve_candidate.shp",
+    "Sariska_Tiger_Reserve_candidate.shx",
+    "Sariska_Tiger_Reserve_candidate.dbf",
+    "Sariska_Tiger_Reserve_candidate.prj",
+    "Sariska_Tiger_Reserve_candidate.cpg",
+    "Sariska_Tiger_Reserve_candidate_shapefile.zip"
+  ],
+  "validation": {
+    "geojson_reopened": true,
+    "kml_reopened": true,
+    "shapefile_reopened": true,
+    "valid_polygonal_nonempty": true,
+    "invalid_count": 0,
+    "empty_count": 0,
+    "status": "ACCEPTED WITH LIMITATIONS — management-purpose KML; legal boundary check pending"
+  },
+  "approval_status": "Forest identity selected; boundary not approved",
+  "known_limitations": [
+    "The Forest Department labels its digital KML as management/information material, under development, and not a final legal boundary.",
+    "Candidate GIS area differs from the published 1,213.34 km² area; independent legal-boundary comparison remains pending."
+  ],
+  "area_note": "Published area and GIS candidate area are separate measurements.",
+  "approximate_geographical_location": "Rajasthan Aravalli Range; candidate extent spans the districts recorded by the Rajasthan Forest Department.",
+  "candidate_bounding_box_midpoint_lon_lat": [
+    76.38006782,
+    27.38324547
+  ],
+  "establishment_and_scope_history": "Rajasthan Forest Department 2018 KML is listed as management/information data; legal boundary status is not confirmed."
+}

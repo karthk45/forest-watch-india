@@ -1,0 +1,81 @@
+{
+  "forest_id": "Bhitarkanika_Wildlife_Sanctuary",
+  "official_name": "Bhitarkanika Wildlife Sanctuary",
+  "alternative_names": [],
+  "state": "Odisha",
+  "districts": [
+    "Kendrapara"
+  ],
+  "ecosystem": "Mangrove, estuarine and wetland ecosystem",
+  "protected_area_category": "Wildlife Sanctuary",
+  "selected_scope": "Bhitarkanika Wildlife Sanctuary",
+  "official_published_area_km2": 673.0,
+  "gis_candidate_area_km2": 695.292,
+  "measurement_crs": "EPSG:32645",
+  "candidate_perimeter_km": 156.551,
+  "bounding_box_west_south_east_north": [
+    86.64820106,
+    20.49238863,
+    87.05813493,
+    20.79629423
+  ],
+  "geometry_types": {
+    "Polygon": 1
+  },
+  "feature_count": 1,
+  "polygon_count": 1,
+  "disconnected_polygon_count": 1,
+  "original_crs": "EPSG:4326",
+  "final_crs": "EPSG:4326",
+  "source_organisation": "National Centre for Sustainable Coastal Management (NCSCM)",
+  "source_dataset": "CompositeHazard/BCA MapServer layer 7 — Boundaries feature Bhitarkanika-Sanctuary",
+  "source_url": "https://gisportal.ncscm.res.in/server/rest/services/CompositeHazard/BCA/MapServer/7",
+  "official_area_reference_url": "https://forest.odisha.gov.in/sites/default/files/2022-03/01.02.2020.%202289%20N%20WL.pdf",
+  "original_source_filename": "Bhitarkanika_Wildlife_Sanctuary_NCSCM_source_boundary_polygon.geojson",
+  "access_date": "2026-12-29",
+  "candidate_files": [
+    "Bhitarkanika_Wildlife_Sanctuary_boundary_candidate.geojson",
+    "Bhitarkanika_Wildlife_Sanctuary_boundary_candidate.kml",
+    "Bhitarkanika_Wildlife_Sanctuary_candidate.shp",
+    "Bhitarkanika_Wildlife_Sanctuary_candidate.shx",
+    "Bhitarkanika_Wildlife_Sanctuary_candidate.dbf",
+    "Bhitarkanika_Wildlife_Sanctuary_candidate.prj",
+    "Bhitarkanika_Wildlife_Sanctuary_candidate.cpg",
+    "Bhitarkanika_Wildlife_Sanctuary_candidate_shapefile.zip"
+  ],
+  "validation": {
+    "geojson_reopened": true,
+    "kml_reopened": true,
+    "shapefile_reopened": true,
+    "valid_polygonal_nonempty": true,
+    "invalid_count": 0,
+    "empty_count": 0,
+    "status": "NEEDS FIX — polygon derived from closed service line; area discrepancy unresolved"
+  },
+  "approval_status": "Forest identity selected; candidate boundary not legally verified",
+  "known_limitations": [
+    "NCSCM layer 7 publishes a Polygon feature named Bhitarkanika-Sanctuary; it is a better direct polygon candidate than the separate boundary line layer.",
+    "Candidate area is 695.292 km² versus the Government of Odisha 2020 notified area of 673 km² (3.31% difference); legal boundary matching remains pending.",
+    "The sanctuary includes estuary, rivers, wetlands and other land; its area is not all mangrove cover.",
+    "The smaller Bhitarkanika National Park polygon is not used."
+  ],
+  "area_note": "Published area and GIS candidate area are separate measurements.",
+  "approximate_geographical_location": "Northeastern Odisha, in the estuarine region of the Brahmani, Dhamra and Baitarani rivers.",
+  "candidate_bounding_box_midpoint_lon_lat": [
+    86.86228481,
+    20.55175763
+  ],
+  "establishment_and_scope_history": "Wildlife Sanctuary notified in 1975. The 2020 Odisha boundary-rationalisation notification records 673 km². A 145 km² National Park lies within the sanctuary and is not used as a substitute.",
+  "area_difference_from_official_km2": 22.292,
+  "area_difference_percent": 3.31,
+  "verification": {
+    "geojson_reopened": true,
+    "kml_reopened": true,
+    "shapefile_reopened": true,
+    "valid_polygonal_nonempty": true,
+    "invalid_count": 0,
+    "empty_count": 0,
+    "status": "ACCEPTED WITH LIMITATIONS — one valid NCSCM sanctuary polygon; 3.31% area difference from 2020 notification and legal match pending"
+  },
+  "source_format": "ArcGIS REST Feature Service; GeoJSON Polygon"
+}

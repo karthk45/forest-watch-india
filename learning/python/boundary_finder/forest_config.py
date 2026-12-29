@@ -1,8 +1,7 @@
-"""Editable forest metadata and project paths for Forest Watch India.
+"""Current eight study-region identities and project paths.
 
-Names, state lists, and confirmation status are kept here so discovery tools
-can share one source of configuration. Only Nallamala is the confirmed pilot;
-the other entries remain provisional working-list items.
+Boundary candidates remain subject to the documented limitations and AOI
+readiness checks; this configuration does not imply legal boundary approval.
 """
 
 from pathlib import Path
@@ -18,50 +17,50 @@ FORESTS = [
         "name": "Nallamala Forest",
         "aliases": ["Nallamala"],
         "states": ["Andhra Pradesh", "Telangana"],
-        "status": "confirmed-pilot",
-        "folder_name": "Nallamala",
+        "status": "selected-candidate",
+        "folder_name": "Nallamala_Forest",
     },
     {
         "name": "Great Himalayan National Park",
         "states": ["Himachal Pradesh"],
-        "status": "provisional",
+        "status": "selected-candidate-with-limitations",
         "folder_name": "Great_Himalayan_National_Park",
     },
     {
-        "name": "Dudhwa Forest Landscape",
+        "name": "Dudhwa National Park",
         "states": ["Uttar Pradesh"],
-        "status": "provisional",
+        "status": "selected-candidate-needs-scope-fix",
         "folder_name": "Dudhwa_Forest_Landscape",
     },
     {
-        "name": "Aravalli Forest Landscape",
-        "states": ["Rajasthan", "Haryana"],
-        "status": "provisional",
-        "folder_name": "Aravalli_Forest_Landscape",
+        "name": "Sariska Tiger Reserve",
+        "states": ["Rajasthan"],
+        "status": "selected-candidate-with-limitations",
+        "folder_name": "Sariska_Tiger_Reserve",
     },
     {
         "name": "Kanha National Park",
         "states": ["Madhya Pradesh"],
-        "status": "provisional",
+        "status": "selected-candidate-with-limitations",
         "folder_name": "Kanha_National_Park",
     },
     {
-        "name": "Silent Valley National Park",
+        "name": "Periyar Tiger Reserve",
         "states": ["Kerala"],
-        "status": "provisional",
-        "folder_name": "Silent_Valley_National_Park",
+        "status": "selected-candidate-needs-full-boundary",
+        "folder_name": "Periyar_Tiger_Reserve",
     },
     {
         "name": "Nilgiri Biosphere Reserve",
         "states": ["Tamil Nadu", "Kerala", "Karnataka"],
-        "status": "provisional",
+        "status": "selected-candidate-multipart",
         "folder_name": "Nilgiri_Biosphere_Reserve",
     },
     {
-        "name": "Pichavaram Mangrove Forest",
-        "states": ["Tamil Nadu"],
-        "status": "provisional",
-        "folder_name": "Pichavaram_Mangrove_Forest",
+        "name": "Bhitarkanika Wildlife Sanctuary",
+        "states": ["Odisha"],
+        "status": "selected-candidate-with-limitations",
+        "folder_name": "Bhitarkanika_Wildlife_Sanctuary",
     },
 ]
 

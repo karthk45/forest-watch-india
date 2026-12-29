@@ -1,0 +1,70 @@
+{
+  "forest_id": "Periyar_Tiger_Reserve",
+  "official_name": "Periyar Tiger Reserve",
+  "alternative_names": [],
+  "state": "Kerala",
+  "districts": [
+    "Idukki",
+    "Pathanamthitta"
+  ],
+  "ecosystem": "Western Ghats forests, grasslands and aquatic habitats",
+  "protected_area_category": "Tiger Reserve",
+  "selected_scope": "Periyar Tiger Reserve",
+  "official_published_area_km2": 925.0,
+  "gis_candidate_area_km2": 783.295,
+  "measurement_crs": "EPSG:32643",
+  "candidate_perimeter_km": 311.226,
+  "bounding_box_west_south_east_north": [
+    76.94010677,
+    9.27110768,
+    77.41595525,
+    9.61294703
+  ],
+  "geometry_types": {
+    "Polygon": 2
+  },
+  "feature_count": 2,
+  "polygon_count": 2,
+  "disconnected_polygon_count": 2,
+  "original_crs": "EPSG:4326",
+  "final_crs": "EPSG:4326",
+  "source_organisation": "National Tiger Conservation Authority",
+  "source_dataset": "PA_TR_Corridor_Final.kml — Periyar National Park and Sanctuary features",
+  "source_url": "https://ntca.gov.in/wp-content/uploads/2022/07/PA_TR_Corridor_Final.zip",
+  "official_area_reference_url": "https://mee-tr.wii.gov.in/Home/Geospatial/periyar-tiger-reserve",
+  "original_source_filename": "NTCA_PA_TR_Corridor_Final_source.zip",
+  "access_date": "2026-12-29",
+  "candidate_files": [
+    "Periyar_Tiger_Reserve_boundary_candidate.geojson",
+    "Periyar_Tiger_Reserve_boundary_candidate.kml",
+    "Periyar_Tiger_Reserve_candidate.shp",
+    "Periyar_Tiger_Reserve_candidate.shx",
+    "Periyar_Tiger_Reserve_candidate.dbf",
+    "Periyar_Tiger_Reserve_candidate.prj",
+    "Periyar_Tiger_Reserve_candidate.cpg",
+    "Periyar_Tiger_Reserve_candidate_shapefile.zip"
+  ],
+  "validation": {
+    "geojson_reopened": true,
+    "kml_reopened": true,
+    "shapefile_reopened": true,
+    "valid_polygonal_nonempty": true,
+    "invalid_count": 0,
+    "empty_count": 0,
+    "status": "NEEDS FIX — full Tiger Reserve boundary not obtained; candidate scope is incomplete"
+  },
+  "approval_status": "Forest identity selected; boundary not approved",
+  "known_limitations": [
+    "The candidate contains two NTCA protected-area features labelled National Park and Sanctuary, not the complete 925 km² Tiger Reserve.",
+    "The official profile distinguishes 881 km² core and 44 km² buffer; the extracted features do not provide that complete core/buffer pair.",
+    "Do not dissolve or describe these two features as the full Tiger Reserve.",
+    "NTCA disclaims accuracy, completeness, currency, and suitability for its KML."
+  ],
+  "area_note": "Published area and GIS candidate area are separate measurements.",
+  "approximate_geographical_location": "Southern Western Ghats, Kerala, in the Periyar and Pamba river catchments.",
+  "candidate_bounding_box_midpoint_lon_lat": [
+    77.17803101,
+    9.44202736
+  ],
+  "establishment_and_scope_history": "Periyar Wildlife Sanctuary was constituted in 1950; an area of 350 km² was notified as Periyar National Park in 1982. Tiger Reserve total is reported as 925 km², including 881 km² core and 44 km² buffer. Current candidate contains only NTCA National Park and Sanctuary features."
+}
